@@ -21,7 +21,7 @@
 
 - *[Validation Étudiant 1 – Gaspard Munguia Coca](./Validation_Gaspard_Munguia_Coca.md)*
 - *[Validation Étudiant 2 – Charlier Thomas](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Schweicher Cyril](./Validation_Etudiant3.md)*
+- *[Validation Étudiant 3 – Schweicher Cyril](./Validation_Schweicher_Cyril.md)*
 - *[Validation Étudiant 4 – Nom](./Validation_Etudiant4.md)*
 
 ---
