@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+Schweicher Cyril
 
 ---
 
@@ -103,4 +103,4 @@
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [13-11-25]
