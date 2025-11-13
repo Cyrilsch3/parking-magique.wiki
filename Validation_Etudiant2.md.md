@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+Charlier Thomas
 
 ---
 
