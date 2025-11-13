@@ -10,7 +10,7 @@
 - *Étudiant 1 — Gaspard Munguia Coca*  
 - Étudiant 2 — Charlier Thomas
 - *Étudiant 3 — Schweicher Cyril  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 4 — Sofiane
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
