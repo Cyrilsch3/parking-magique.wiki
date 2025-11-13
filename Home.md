@@ -8,7 +8,7 @@
 
 ### Membres du groupe
 - *Étudiant 1 — Gaspard Munguia Coca*  
-- *Étudiant 2 — Charlier Thomas
+- Étudiant 2 — Charlier Thomas
 - *Étudiant 3 — Nom à compléter*  
 - *Étudiant 4 — Nom à compléter*
 
