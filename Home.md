@@ -7,7 +7,7 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Nom à compléter*  
+- *Étudiant 1 — Gaspard Munguia Coca*  
 - *Étudiant 2 — Nom à compléter*  
 - *Étudiant 3 — Nom à compléter*  
 - *Étudiant 4 — Nom à compléter*
