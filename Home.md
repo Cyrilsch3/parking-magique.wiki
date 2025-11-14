@@ -33,7 +33,7 @@
 #### 1.1 Cahier des Charges
 *Exprime un besoin client de manière claire et précise.*
 
-[Lien vers le cahier des charges](./Cahier_des_charges.md)
+[Lien vers le cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charges%20DEV2.pdf)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
