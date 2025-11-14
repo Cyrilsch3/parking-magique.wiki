@@ -10,10 +10,12 @@ Charlier Thomas
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+Création de ma représentation des étapes d'arrivées d'un client dans le parking
+![F75D0087-3EF8-4DDE-AAEE-FA0DF1EEF0AC_1_201_a](https://github.com/user-attachments/assets/2da31f03-f340-439a-8e75-d80e5cdd8c7e)
 
+Création des taches du projet
+
+Bref première idées des class utiles par la suite
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
