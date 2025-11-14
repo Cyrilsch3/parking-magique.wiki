@@ -36,8 +36,8 @@
 [Lien vers le cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charges%20DEV2.pdf)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
-*Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
-→ *[Échange avec le bot](./Echange_Bot.md)*
+ 
+→ *[Échange avec le bot](https://chatgpt.com/share/6910fd97-f234-800f-9d0b-41550d6db8f3)*
 
 ---
 
