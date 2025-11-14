@@ -17,6 +17,8 @@ Création des taches du projet
 
 Bref première idées des class utiles par la suite
 
+Début de création des épics 
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
