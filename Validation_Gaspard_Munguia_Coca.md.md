@@ -11,8 +11,8 @@
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
-> Je suis responsable de la mise en place quasi Totale du cahier des charges, j'ai d'abord établie un contact avec le client afin de savoir quel  
-> était ces besoins, j'ai ensuite sur base de ça demande rédigé le cahier des charges, en mettant en place la structure et la mise en page.
+> Je suis responsable de la mise en place quasi Totale du cahier des charges, j'ai d'abord établie un contact avec le client afin de savoir quel était 
+> ces besoins, j'ai ensuite sur base de ça demande rédigé le cahier des charges, en mettant en place la structure et la mise en page.
 > Et pour finir je me suis occupé de détailler tout les points d'intérêts du client
 
 *Les avez-vous relues, complétées et corrigées ?*
