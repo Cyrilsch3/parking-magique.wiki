@@ -23,6 +23,7 @@
 <img width="1553" height="639" alt="image" src="https://github.com/user-attachments/assets/0812200a-5c49-4949-a7c4-c051f686ab73" />
 
 
+*(Contenu et qualité suffisants.)*
 
 ---
 
@@ -30,6 +31,10 @@
 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
+> Afin d'aider Mon groupe je me suis chargée de mettre les base du diagramme UML (voir image ci-dessous) ceci n'est pas la version finale, Mais on ce rapproche déjà très bien de la version finale, j'ai tout crée moi-même a partir de rien. Je me suis basée sur le cahier des charges et sur la demande du client, tout en prenant en compte le faite qu'il y aura un système centrale de contrôle là ou toutes les données pourront être retrouvées et traiter.
+
+<img width="1231" height="770" alt="Capture d&#39;écran 2025-11-17 200809" src="https://github.com/user-attachments/assets/73fe6714-a8ee-4cfd-bbf2-3b589585c7fc" />
+
 *(Contenu et qualité suffisants.)*
 
 ---
