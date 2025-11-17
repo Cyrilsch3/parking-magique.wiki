@@ -8,9 +8,9 @@
 
 ### Membres du groupe
 - *Étudiant 1 — Gaspard Munguia Coca*  
-- Étudiant 2 — Charlier Thomas
-- *Étudiant 3 — Schweicher Cyril  
-- *Étudiant 4 — Sofiane
+- *Étudiant 2 — Charlier Thomas*
+- *Étudiant 3 — Schweicher Cyril*
+- *Étudiant 4 — Sofiane*
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
@@ -104,5 +104,5 @@
 
 ---
 
-*Dernière mise à jour : [13-11-25]*
+*Dernière mise à jour : [17-11-25]*
 
