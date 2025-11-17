@@ -144,7 +144,7 @@ pop-ups inutiles.
 
 #### 3. Palette de couleurs :
 
-Cahier des charges DEV2.pdf
+[Voir dans la cahier des charges](Cahier des charges DEV2.pdf)
 
 #### 4. Typographie :
 
