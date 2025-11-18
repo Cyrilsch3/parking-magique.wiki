@@ -38,7 +38,7 @@ de la mettre en place et de la faire fonctionner selon les besoin et les nécess
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
  
-→ *[Échange avec le bot](https://chatgpt.com/share/6910fd97-f234-800f-9d0b-41550d6db8f3)*
+→ *[Échange avec le bot](https://chatgpt.com/share/68f9ea03-4344-8006-b7e9-a99e13cb30f7)*
 
 ---
 
