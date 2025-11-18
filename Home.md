@@ -14,6 +14,8 @@
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
+> Le Project Consiste A développer une application Pour un client (dans notre cas quelqu'un qui s'occupe d'un parking)
+de la mettre en place et de la faire fonctionner selon les besoin et les nécessité du client 
 
 ---
 
@@ -104,5 +106,5 @@
 
 ---
 
-*Dernière mise à jour : [17-11-25]*
+*Dernière mise à jour : [18-11-25]*
 
