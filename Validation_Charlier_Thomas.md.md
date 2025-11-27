@@ -27,8 +27,8 @@ Début de création des épics
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
+*Réflexion de groupe*  
+
 
 ---
 
