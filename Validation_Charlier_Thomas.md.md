@@ -12,44 +12,44 @@
 - Préparation d’une liste de questions pertinentes à poser au client.  
 - Création d’une première représentation du parcours d’un client lors de son arrivée dans le parking.  
   ![diagramme](https://github.com/user-attachments/assets/2da31f03-f340-439a-8e75-d80e5cdd8c7e)
-- Conception d’un premier diagramme UML basé sur ma compréhension du projet.  
+- Première conception d’un diagramme UML basé sur ma compréhension initiale du projet.  
   ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/diagrame.png)
-- Identification et création des premières tâches du projet.  
-- Élaboration d’une première idée des classes utiles pour la suite du développement.  
-- Début de la rédaction des *epics*.
+- Identification et création des différentes tâches du projet.  
+- Définition d’une première liste de classes qui pourraient être utiles pour le développement.  
+- Début de rédaction des *epics*.
 
 ---
 
 # Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ## **2. Séance 1 — Diagramme UML**
-- Travail de réflexion en groupe pour établir une modélisation cohérente du système.
+- Réflexion de groupe afin d’obtenir une modélisation plus cohérente et complète du système.
 
 ---
 
 # Écrire une application Python suivant les bonnes pratiques de programmation
 
 ## **3. Séance 1 — Base OO**
-Principes orientés objet : définition, instanciation, utilisation des classes.  
+Principes orientés objet : définition, instanciation, utilisation de classes.  
 → *Ajouter lien GitHub.*
 
 ## **4. Séance 2 — @property**
-Utilisation des décorateurs `@property` pour gérer getters et setters.  
+Utilisation des décorateurs `@property` pour créer getters et setters propres.  
 → *Ajouter lien GitHub.*
 
 ## **5. Séance 2 — Containers**
-Manipulation des structures de données Python : listes, dictionnaires, ensembles, tuples…  
+Manipulation des structures de données Python (listes, dictionnaires, ensembles, tuples…).  
 → *Ajouter lien GitHub.*
 
 ## **6. Séance 2 — Exception**
-Création et utilisation d’une exception personnalisée, avec gestion complète du déclenchement et de la capture.  
+Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
 → *Ajouter lien GitHub.*
 
 ## **7. Séance 2 — Avancé**
-Mise en pratique d’au moins trois concepts :  
+Mise en œuvre de plusieurs concepts avancés :  
 - expressions régulières  
-- filtres et *map*  
-- fonctions *lambda*  
+- filtres et `map`  
+- fonctions `lambda`  
 - générateurs  
 - décorateurs  
 → *Ajouter trois liens GitHub.*
@@ -59,8 +59,8 @@ Mise en pratique d’au moins trois concepts :
 # Valider le code produit
 
 ## **8. Séance 3 — Spécifications et tests unitaires**
-- Deux spécifications correctement rédigées.  
-- Deux tests unitaires pertinents et fonctionnels.  
+- Rédaction de deux spécifications correctes et précises.  
+- Création de deux tests unitaires pertinents.  
 → *Ajouter lien GitHub.*
 
 ---
@@ -71,45 +71,88 @@ Mise en pratique d’au moins trois concepts :
 
 ### Mon apport au projet  
 - **En pratique :**  
-  Participation active au développement, à la réflexion technique et à la conception des différents éléments du projet.
+  Contribution au développement, aux tests, à la création des classes et à la réflexion autour des fonctionnalités du parking.
 
 - **Dans l’organisation :**  
-  Contribution à la répartition des tâches, à la coordination avec les membres du groupe et à la cohérence globale du travail.
+  Participation à la répartition des tâches, à la coordination au sein du groupe et à la structure globale du projet.
 
 ---
 
 ## **10. Séance 3 — Git**
 
 ### Utilisation de Git
-- **Format de nommage des commits :** utilisation de messages clairs et structurés.  
-- **Nombre de commits :** contributions régulières au fil de l’avancement du projet.  
-- **Branches :** usage pertinent de branches pour organiser les fonctionnalités et éviter les conflits.  
-- **Autres éléments :** gestion collaborative fluide et respect des bonnes pratiques Git.
+
+- **Format des messages de commit :**  
+  Messages courts, clairs et centrés sur une action précise.
+
+- **Nombre de commits :**  
+  Commits réguliers tout au long de l’avancement du projet.
+
+- **Branches :**  
+  Utilisation des branches pour isoler certaines fonctionnalités avant fusion.
+
+- **Autres éléments :**  
+  Participation active à la gestion collaborative du dépôt.
+
+---
+
+# Mes commits Git et ce qu’ils apportent
+
+### 🔗 **1. Création initiale des classes**  
+https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c  
+→ Création du premier fichier contenant les classes principales du projet.  
+  Après réflexion, cette structure a ensuite été modifiée pour mieux répondre aux besoins.
+
+---
+
+### 🔗 **2. Ajout d’un test d’abonnement**  
+https://github.com/Cyrilsch3/parking-magique/commit/3f8921931ca96bdc6013f0eadf5e69a63a96126f  
+→ Ajout d’un test unitaire permettant de vérifier la validité d’un abonnement.
+
+---
+
+### 🔗 **3. Ajout des données clients + compteur de places (ensuite jugé inutile)**  
+https://github.com/Cyrilsch3/parking-magique/commit/602ff858c15a8a8ed5584f8f52cc1238fc991304  
+→ Ajout des informations liées au client et mise en place d’un compteur de places, finalement abandonné car non pertinent.
+
+---
+
+### 🔗 **4. Gestion des places réservées + liste des abonnements**  
+https://github.com/Cyrilsch3/parking-magique/commit/aac5ccbfc9a66e3ab55be5bd4455c87b25fed0aa  
+→ Ajout de la possibilité de bloquer une place pour un abonnement.  
+→ Introduction d’une variable de classe pour stocker les places et les abonnements.
+
+---
+
+### 🔗 **5. Génération automatique d’un ID pour les places**  
+https://github.com/Cyrilsch3/parking-magique/commit/5bfbf2dd1ba9e3b78d6572eeff42e1bdbafb453c  
+→ Ajout d’un système permettant de calculer un identifiant unique pour chaque place.
+
+---
+
+### 🔗 **6. Création des classes Parking et Tarifs**  
+https://github.com/Cyrilsch3/parking-magique/commit/7cb534e27fe66b7eac5b78f32d748100e6081ba3  
+→ Création de la classe `Parking` regroupant les variables et fonctions principales pour alléger la logique dans `Place` et `Abonnement`.  
+→ Ajout de la classe `Tarifs` dédiée à l’enregistrement et à la gestion des différents tarifs du parking.
+
+---
+
+### 🔗 **7. Ajout des tarifs d’abonnement + création de la fonction de création d’abonnement**  
+https://github.com/Cyrilsch3/parking-magique/commit/c5cb754a5864858e51a1befd7fffe0271789d89a  
+→ Mise en place des tarifs liés aux types d’abonnement.  
+→ Création d’une fonction permettant de générer un abonnement basique.
+
+---
+
+### 🔗 **8. Suppression de l’option “ticket perdu”**  
+https://github.com/Cyrilsch3/parking-magique/commit/b53eb09a28cd07a766964df2a110c2e76187f7ef  
+→ Suppression de la fonction “ticket perdu” car elle n’avait plus de sens : tout le système repose désormais sur la plaque du véhicule, pas sur un ticket.
 
 ---
 
 # Bonus
 
-### Éléments valorisants possibles
-- Quantité de travail importante  
-- Qualité de réalisation particulièrement soignée  
-- Utilisation efficace de concepts avancés  
-- Fonctionnalité originale ou challenging  
-- Explications détaillées et structurées  
-- User stories rédigées  
-- etc.
-
-### Autres exemples qui peuvent être mentionnés
-- Communication via sockets  
-- Base de données intégrée  
-- Architecture MVW  
-- Programmation concurrente  
-- Packaging complet de l’application  
-- Système de logs  
-- Workflow Git poussé (branches parallèles, pull requests…)  
-- Automatisation (CI/CD, GitHub Actions…)  
-- Scripts système  
-- …
+*(À compléter si nécessaire)*
 
 ---
 
