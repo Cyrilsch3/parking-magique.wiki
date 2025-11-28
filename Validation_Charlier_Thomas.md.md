@@ -15,6 +15,9 @@ Réflexion de questions pertientes a poser au client
 Création de ma représentation des étapes d'arrivées d'un client dans le parking
 ![F75D0087-3EF8-4DDE-AAEE-FA0DF1EEF0AC_1_201_a](https://github.com/user-attachments/assets/2da31f03-f340-439a-8e75-d80e5cdd8c7e)
 
+création de mon point de vue sur le diagrame UML 
+![F75D0087-3EF8-4DDE-AAEE-FA0DF1EEF0AC_1_201_a](https://github.com/Cyrilsch3/parking-magique/blob/main/diagrame.png)
+
 Création des taches du projet
 
 Bref première idées des class utiles par la suite
