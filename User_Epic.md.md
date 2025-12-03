@@ -67,6 +67,20 @@
 5. Messages clairs et non ambiguës
 > En tant qu’utilisateur, je veux que tous les messages soient compréhensibles et précis afin d’éviter toute confusion.
 
+## EPIC 5 - Sauvegarde et sécurité
+- Objectif Epic : Protéger les données du parking et assurer la sécurité des opérations.
 
+### User Stories
+1. Sauvegarde des données
+> En tant qu’administrateur, je veux pouvoir sauvegarder manuellement les données afin de sécuriser les informations du parking.
+
+2. Journalisation des actions
+En tant qu’administrateur, je veux que chaque action soit enregistrée dans un journal afin de pouvoir retracer les modifications.
+
+3. Confirmation avant suppression
+> En tant qu’utilisateur, je veux que le système demande confirmation avant toute suppression afin d’éviter les erreurs.
+
+4. Système non connecté à internet
+> En tant qu’administrateur, je veux que le système fonctionne en local afin d’éviter tout risque de fuite de données.
 
 
