@@ -51,7 +51,6 @@ J'ai aussi crée le user sotry et l'épic a moi seul. sans aide du groupe : *[Us
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py*
-dans ma class Abbo certaines "variables" sont privées j'utilise don @property pour les rendre disponible en console, j'en ai besoin pour ajouter la liste d'abonnée de base et les attribuer a des places de parking. 
 
 ```python
 class Abonne:
