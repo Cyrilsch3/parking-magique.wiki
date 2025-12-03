@@ -56,7 +56,7 @@
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+*[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -119,4 +119,4 @@
 
 ---
 
-*Dernière mise à jour : [1/12/2025]*
+*Dernière mise à jour : [03/12/2025]*
