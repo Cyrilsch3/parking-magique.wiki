@@ -119,7 +119,6 @@ les exceptions ce trouve ici principalement dans le terminal et dans la console,
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 *[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
-*[Pour les tests unitaires voici mes deux tests unitaires](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)*
 ici les deux spécification pertinent ce trouvent dans : la fonction réserver qui ce trouve dans la casse Place; celle-ci renvoie true/false sur base du résultat :
 
 ```python 
@@ -141,7 +140,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
             print(f"L'étage {self.etage}, place {self.numero} est déjà occupée.")
             return False
 ``` 
-
+*[Pour les tests unitaires voici mes deux tests unitaires](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)*
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
