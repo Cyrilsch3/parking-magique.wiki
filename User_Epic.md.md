@@ -75,7 +75,7 @@
 > En tant qu’administrateur, je veux pouvoir sauvegarder manuellement les données afin de sécuriser les informations du parking.
 
 2. Journalisation des actions
-En tant qu’administrateur, je veux que chaque action soit enregistrée dans un journal afin de pouvoir retracer les modifications.
+> En tant qu’administrateur, je veux que chaque action soit enregistrée dans un journal afin de pouvoir retracer les modifications.
 
 3. Confirmation avant suppression
 > En tant qu’utilisateur, je veux que le système demande confirmation avant toute suppression afin d’éviter les erreurs.
