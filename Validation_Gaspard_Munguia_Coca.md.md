@@ -49,14 +49,58 @@
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py*
+dans ma class Abbo certaines "variables" sont privées j'utilise don @property pour les rendre disponible en console, j'en ai besoin pour ajouter la liste d'abonnée de base et les attribuer a des places de parking. 
+
+```python
+class Abonne:
+    """
+    Initialise un abonné qui créera et ajoutera un abonné à une liste d'abonnés
+    """
+    def __init__(self, nom, prenom, plaque_voiture, duree, date_debut=None, place_reservee=None):
+        self.__nom = nom
+        self.__prenom = prenom
+        self.plaque_voiture = plaque_voiture
+        self.__duree = duree
+        self.__date_debut = date_debut or datetime.today()
+        self.__place_reservee = place_reservee
+
+    # --- Propriétés pour accéder aux attributs privés ---
+    @property
+    def nom(self):
+        return self.__nom
+
+    @property
+    def prenom(self):
+        return self.__prenom
+
+    @property
+    def duree(self):
+        return self.__duree
+
+    @property
+    def date_debut(self):
+        return self.__date_debut
+
+    @property
+    def place_reservee(self):
+        return self.__place_reservee
+
+    # Optionnel : permettre de modifier la place réservée
+    @place_reservee.setter
+    def place_reservee(self, nouvelle_place):
+        self.__place_reservee = nouvelle_place
+```
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+Pour stocker pour l'instant mes données comme les places de parking ou des clients, ou des tarifs, j'utilise des liste de données, elle seront remplacer plus tard par une base de donnée en liteSQL.
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+
+les exceptions ce trouve ici principalement dans le terminal et dans la console, pour éviter les erreurs de type EOFError (si aucune entrée est donnée pour éviter un gros message d'erreur en console et une fin propre du programme. 
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
