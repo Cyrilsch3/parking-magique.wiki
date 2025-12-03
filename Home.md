@@ -37,7 +37,7 @@ de la mettre en place et de la faire fonctionner selon les besoin et les nécess
 [Lien vers le cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charges%20DEV2.pdf)
 
 #### Voici notre User story et notre Epic pour le project
-- *[User story / epic ](./User/Epic.md)*
+- *[User story / epic ](./User_Epic.md)*
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
  
