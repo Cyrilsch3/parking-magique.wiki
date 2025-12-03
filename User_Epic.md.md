@@ -1,4 +1,4 @@
-# EPICS et User Stories — Application de gestion de parking “Mr. Stationneur”
+# EPICS et User Stories - Application de gestion de parking “Mr. Stationneur”
 
 ## EPIC 1 - Gestion des places
 - Objectif Epic : Permettre à Mr. Stationneur et à ses employés de visualiser et gérer les places du parking facilement.
