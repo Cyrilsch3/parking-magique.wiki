@@ -120,6 +120,28 @@ les exceptions ce trouve ici principalement dans le terminal et dans la console,
 *Deux tests unitaires pertinents.*  
 *[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
 
+ici les deux spécification pertinent ce trouvent dans : la fonction réserver qui ce trouve dans la casse Place; celle-ci renvoie true/false sur base du résultat :
+
+```python 
+    def occuper(self, voiture):
+        """
+        attribue cette place a une plaque de voiture donnée
+        :parma voiture: la plaque d'imatriculation de l'abbonée qui l'occupe
+        """
+        if self.plaque_reservee and voiture != self.plaque_reservee:
+            print(f"l'étage {self.etage}, Place {self.zone + self.numero} est reservée pour {self.plaque_reservee} !")
+            print(f"Veuillez introduire une autre place pour vous garer !!")
+        if not self.est_occupe:
+            self.voiture = voiture
+            self.est_occupe = True
+            self.dateArrivee = datetime.today()
+            print(f"voiture {voiture} garée a l'étage {self.etage}, place {self.numero}")
+            return True
+        else:
+            print(f"L'étage {self.etage}, place {self.numero} est déjà occupée.")
+            return False
+``` 
+
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
