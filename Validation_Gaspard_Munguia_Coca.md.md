@@ -38,6 +38,7 @@
 *(Contenu et qualité suffisants.)*
 
 J'ai aussi crée le user sotry et l'épic a moi seul. sans aide du groupe : *[User story / epic ](./User_Epic.md)*
+
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
