@@ -140,7 +140,10 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
             print(f"L'étage {self.etage}, place {self.numero} est déjà occupée.")
             return False
 ``` 
-*[Pour les tests unitaires voici mes deux tests unitaires](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)*
+
+[Pour les tests unitaires voici mes deux tests unitaires](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
+
+
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
