@@ -44,7 +44,7 @@
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 [MVP.py](https://github.com/Cyrilsch3/parking-magique/blob/main/MVP.py)
- j'ai crée ce fichier et travaille dessus de façon individuel afin de crée le meilleur MVP possible.
+ j'ai crée ce fichier et travaille dessus de façon individuel afin de crée un code lisible pour vous uniquement dans un fichier que j'ai coder seul, toutes le code que vous voyez ici, sera implémentée dans le MVP principale.
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
