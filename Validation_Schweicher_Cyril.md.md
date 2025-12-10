@@ -10,9 +10,12 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*En parallèle du cahier des charges de Gaspard, j'ai moi aussi crée un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en e basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*  
+*En parallèle du cahier des charges de Gaspard, j'ai moi aussi crée un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en e basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*
+  
 *Le reste du groupe à été chargé de relire et de corriger derrière moi pour être sur que notre cahier des charges était bien complet.*  
+
 *https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charge1.docx*
+
 C'est le reste du groupe qui à été chargé de poser les questions au client et j'ai relu la conversation puis poser certaine question supplémentaire à ce dernier pour pouvoir rédiger le cahier des charges.
 
 ---
