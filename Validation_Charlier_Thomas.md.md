@@ -31,7 +31,7 @@
 
 ## **3. Séance 1 — Base OO**
 Principes orientés objet : définition, instanciation, utilisation de classes.  
-[*vide*](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)
+https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c
 Le push au global
 
 ## **4. Séance 2 — @property**
