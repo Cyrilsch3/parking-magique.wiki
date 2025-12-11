@@ -10,19 +10,18 @@
 ## **1. Séance 1 — Cahier des charges**
 
 - Préparation d’une liste de questions pertinentes à poser au client.  
+- Conversation avec le client 
 - Création d’une première représentation du parcours d’un client lors de son arrivée dans le parking.  
   ![diagramme](https://github.com/user-attachments/assets/2da31f03-f340-439a-8e75-d80e5cdd8c7e)
-- Première conception d’un diagramme UML basé sur ma compréhension initiale du projet.  
-  ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/diagrame.png)
-- Identification et création des différentes tâches du projet.  
-- Définition d’une première liste de classes qui pourraient être utiles pour le développement.  
-- Début de rédaction des *epics*.
+- Rellecture et correction 
 
 ---
 
 # Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ## **2. Séance 1 — Diagramme UML**
+- Première conception d’un diagramme UML basé sur ma compréhension initiale du projet.  
+  ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/diagrame.png)
 - Réflexion de groupe afin d’obtenir une modélisation plus cohérente et complète du système.
 
 ---
@@ -31,15 +30,24 @@
 
 ## **3. Séance 1 — Base OO**
 Principes orientés objet : définition, instanciation, utilisation de classes.  
-→ *Ajouter lien GitHub.*
+*vide*
 
 ## **4. Séance 2 — @property**
 Utilisation des décorateurs `@property` pour créer getters et setters propres.  
-→ *Ajouter lien GitHub.*
+-https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c
+
 
 ## **5. Séance 2 — Containers**
 Manipulation des structures de données Python (listes, dictionnaires, ensembles, tuples…).  
-→ *Ajouter lien GitHub.*
+-https://github.com/Cyrilsch3/parking-magique/commit/3f8921931ca96bdc6013f0eadf5e69a63a96126f#diff-087a8e65b7a2587ac7ac43f50eba3e369eda6f35a71a5868872726549e64ff6aR123-R187
+
+lignes : 
+176 --> plaques =[]
+187 --> Abonnement.plaques.append([plaque, self.date_fin()])
+119 --> for plaque_abonnement, date_fin in Abonnement.plaques:
+            if self.plaque == plaque_abonnement:
+                if date_fin >= aujourdhui:
+                    abonnement_actif = True
 
 ## **6. Séance 2 — Exception**
 Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
