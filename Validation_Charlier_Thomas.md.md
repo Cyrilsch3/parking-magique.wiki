@@ -45,15 +45,17 @@ Manipulation des structures de données Python (listes, dictionnaires, ensembles
 - https://github.com/Cyrilsch3/parking-magique/commit/3f8921931ca96bdc6013f0eadf5e69a63a96126f#diff-087a8e65b7a2587ac7ac43f50eba3e369eda6f35a71a5868872726549e64ff6aR123-R187
 
 lignes :  
-176 -->  
+- 176 -->  
 `plaques =[]`  
-187  
+- 187  
   `Abonnement.plaques.append([plaque, self.date_fin()])`  
-119
+- 119
   ```for plaque_abonnement, date_fin in Abonnement.plaques:
             if self.plaque == plaque_abonnement:
                 if date_fin >= aujourdhui:
                     abonnement_actif = True```  
+
+
 
 ## **6. Séance 2 — Exception**
 Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
