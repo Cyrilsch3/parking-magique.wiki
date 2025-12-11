@@ -2,6 +2,7 @@
 
 ## **Nom de l’étudiant**  
 **Charlier Thomas**
+*Les push n'ont pas tous été faits avec le même compte au début du projet mais m'appartiennent bel et bien*
 
 ---
 
@@ -30,7 +31,8 @@
 
 ## **3. Séance 1 — Base OO**
 Principes orientés objet : définition, instanciation, utilisation de classes.  
-*vide*
+[*vide*](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)
+Le push au global
 
 ## **4. Séance 2 — @property**
 Utilisation des décorateurs `@property` pour créer getters et setters propres.  
@@ -41,17 +43,18 @@ Utilisation des décorateurs `@property` pour créer getters et setters propres.
 Manipulation des structures de données Python (listes, dictionnaires, ensembles, tuples…).  
 -https://github.com/Cyrilsch3/parking-magique/commit/3f8921931ca96bdc6013f0eadf5e69a63a96126f#diff-087a8e65b7a2587ac7ac43f50eba3e369eda6f35a71a5868872726549e64ff6aR123-R187
 
--lignes : 
--176 --> plaques =[]
--187 --> Abonnement.plaques.append([plaque, self.date_fin()])
--119 --> for plaque_abonnement, date_fin in Abonnement.plaques:
+lignes : 
+176 --> plaques =[]
+187 --> Abonnement.plaques.append([plaque, self.date_fin()])
+119 --> for plaque_abonnement, date_fin in Abonnement.plaques:
             if self.plaque == plaque_abonnement:
                 if date_fin >= aujourdhui:
                     abonnement_actif = True
 
 ## **6. Séance 2 — Exception**
 Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
-→ *Ajouter lien GitHub.*
+https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100R24-R183
+lignes : 133, 143, 153, 163, 173, 183, 193, 290
 
 ## **7. Séance 2 — Avancé**
 Mise en œuvre de plusieurs concepts avancés :  
