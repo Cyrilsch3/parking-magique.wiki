@@ -54,8 +54,8 @@ Manipulation des structures de données Python (listes, dictionnaires, ensembles
 
 ## **6. Séance 2 — Exception**
 Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
-https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100R24-R183
-lignes : 133, 143, 153, 163, 173, 183, 193, 290
+- https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100R24-R183
+- lignes : 133, 143, 153, 163, 173, 183, 193, 290
 
 ## **7. Séance 2 — Avancé**
 Mise en œuvre de plusieurs concepts avancés :  
