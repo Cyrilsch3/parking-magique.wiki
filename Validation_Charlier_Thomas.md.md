@@ -69,17 +69,24 @@ Création d’une exception personnalisée, gestion et utilisation appropriée d
 
 ## **7. Séance 2 — Avancé**
 Mise en œuvre de plusieurs concepts avancés :  
-- expressions régulières : 
+- expressions régulières : https://github.com/Cyrilsch3/parking-magique/commit/b82ee320735caf65b8c8757f5afcd5359c45727b
 ```
         pattern = r"^[A-Z]{1,3}[- ]?[0-9]{1,4}[- ]?[A-Z]{0,3}$"
         if not re.match(pattern, value):
             raise ValueError("Format de plaque européenne invalide")
 ```  
-- filtres et `map`  
-- fonctions `lambda`  
-- générateurs  
-- décorateurs: 
-https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c  
+- fonctions `lambda`: https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b
+```
+backup_files.sort(key=lambda fn: datetime.strptime(fn.replace('parking_', '').replace('.json', ''), '%Y-%m-%d_%H-%M-%S')) 
+``
+- générateurs : https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b
+```
+def iter_abonnements_valides(cls):
+        for ab in cls.abonnements():
+            if ab.date_fin() > date.today():
+                yield ab
+```
+- décorateurs : https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c  
 Lignes : 28,41,54,...
   
 → *Ajouter trois liens GitHub.*
