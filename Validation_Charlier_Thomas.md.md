@@ -53,10 +53,12 @@ lignes :
 - 187  
   `Abonnement.plaques.append([plaque, self.date_fin()])`  
 - 119
-  ```for plaque_abonnement, date_fin in Abonnement.plaques:
+```
+for plaque_abonnement, date_fin in Abonnement.plaques:
             if self.plaque == plaque_abonnement:
                 if date_fin >= aujourdhui:
-                    abonnement_actif = True```  
+                    abonnement_actif = True
+```  
 
 
 
