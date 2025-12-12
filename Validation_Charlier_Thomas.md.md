@@ -109,8 +109,7 @@ Mise en œuvre de plusieurs concepts avancés :
 
 ## **8. Séance 3 — Spécifications et tests unitaires**
 
-- Rédaction de deux spécifications correctes et précises.  
-- Création de deux tests unitaires pertinents.  
+- [comit](https://github.com/Cyrilsch3/parking-magique/commit/b97dde40747c6c3b02ba2e0a415e19d3d9955b95)
 
 → *Ajouter lien GitHub.*
 
