@@ -108,10 +108,10 @@ Mise en œuvre de plusieurs concepts avancés :
 # Valider le code produit
 
 ## **8. Séance 3 — Spécifications et tests unitaires**
+- Test pour occuper place et liberer place  
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/b97dde40747c6c3b02ba2e0a415e19d3d9955b95)
 
-- [Commit](https://github.com/Cyrilsch3/parking-magique/commit/b97dde40747c6c3b02ba2e0a415e19d3d9955b95)
 
-→ *Ajouter lien GitHub.*
 
 ---
 
@@ -149,10 +149,10 @@ Mise en œuvre de plusieurs concepts avancés :
 # Bonus
 
 - **Ajout d'un système de sauvegarde en .json, avec aide de l'ia pour recharger par la suite les données**  
-- [Commit](https://github.com/Cyrilsch3/parking-magique/commit/fe32eadcd879be26d10bb742c20bbe741e5136bd#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100)  
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/fe32eadcd879be26d10bb742c20bbe741e5136bd#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100)  
 
 - **Premiere version du GUI avec aide de l'ia pour les imports a utiliser et les explications sur la manière de faire**  
-- [Commit](https://github.com/Cyrilsch3/parking-magique/commit/869e76e7af78c4a1584e87033c7e4c444302e154)
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/869e76e7af78c4a1584e87033c7e4c444302e154)
 
 
 ---
