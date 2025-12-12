@@ -69,7 +69,12 @@ Création d’une exception personnalisée, gestion et utilisation appropriée d
 
 ## **7. Séance 2 — Avancé**
 Mise en œuvre de plusieurs concepts avancés :  
-- expressions régulières  
+- expressions régulières : 
+```
+        pattern = r"^[A-Z]{1,3}[- ]?[0-9]{1,4}[- ]?[A-Z]{0,3}$"
+        if not re.match(pattern, value):
+            raise ValueError("Format de plaque européenne invalide")
+```  
 - filtres et `map`  
 - fonctions `lambda`  
 - générateurs  
