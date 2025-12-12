@@ -148,8 +148,13 @@ Mise en œuvre de plusieurs concepts avancés :
 
 # Bonus
 
-*(À compléter si nécessaire)*
+- **Ajout d'un système de sauvegarde en .json, avec aide de l'ia pour recharger par la suite les données**
+-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/fe32eadcd879be26d10bb742c20bbe741e5136bd#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100)
+
+- **Premiere version du GUI avec aide de l'ia pour les imports a utiliser et les explications sur la manière de faire**
+-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/869e76e7af78c4a1584e87033c7e4c444302e154)
+
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [12/12/2025]*
