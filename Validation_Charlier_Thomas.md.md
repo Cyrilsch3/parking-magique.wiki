@@ -101,7 +101,7 @@ Mise en œuvre de plusieurs concepts avancés :
   [Commit](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
   Lignes : 28, 41, 54, ...
 
-→ *Ajouter trois liens GitHub.*
+
 
 ---
 
