@@ -63,6 +63,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189a
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
+
 *Utilisation de fonction lambda pour le tri des places par étages et par id ligne 193
 
 https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
@@ -73,8 +74,11 @@ https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b284
 
 Filtre lignes 66 à 75
 
-https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674*
+https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
 
+Décorateur ligne 112, 122, 138 et 153
+
+https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6*
 ---
 
 ## Valider le code produit
