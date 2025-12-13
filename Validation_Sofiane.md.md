@@ -10,15 +10,13 @@ Sofiane
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
-
+Avec l'ensemble du groupe, j'ai été chargé de relire, compléter et corriger le cahier des charges final rédigé par Cyril (https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charge1.docx) (qui l'a lui même fait En parallèle du cahier des charges de Gaspard (voir wiki Cyril)).
+J'ai également participé activement à la préparation / formulation des questions pour le client.
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
-### 2. Séance 1 — Diagramme UML
+### 2. Séance 1 — Diagramme UML ATTENTION
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
@@ -26,23 +24,23 @@ Sofiane
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Base OO
+### 3. Séance 1 — Base OO ATTENTION
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
-### 5. Séance 2 — Containers
+### 5. Séance 2 — Containers ATTENTION
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
-### 6. Séance 2 — Exception
+### 6. Séance 2 — Exception ATTENTION
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 
-### 7. Séance 2 — Avancé
+### 7. Séance 2 — Avancé ATTENTION
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
 - *filtres et maps*  
@@ -55,7 +53,7 @@ Sofiane
 
 ## Valider le code produit
 
-### 8. Séance 3 — Spécifications et tests unitaires
+### 8. Séance 3 — Spécifications et tests unitaires ATTENTION
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
@@ -66,15 +64,22 @@ Sofiane
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- *J’ai contribué activement au développement de l’application, notamment à la création de l’interface graphique (GUI) ainsi qu’aux phases de tests afin de vérifier le bon fonctionnement des différentes fonctionnalités.
+J’ai également participé à l’optimisation des classes Tarif et Parking, en améliorant leur logique et leur organisation pour rendre le code plus efficace et plus lisible.*
+  
+- *J’ai pris part aux réunions de groupe visant à organiser le travail et à répartir les tâches entre les membres. J’ai également contribué à la coordination de l’équipe et à la réflexion globale du projet pour avoir une progression cohérente et efficace.*
 
-### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+### 10. Séance 3 — Git ATTENTION
+*Expliquer votre usage de Git :*
+
+*format de noms de commits*
+Nom des commit en fonction du rôle de celui-ci + explication sur se qu'il fait (pas tout le temps respecté)
+
+*nombre de commits*
+Commit réguliers tout au long du projet.
+
+utilisation de branches
+Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci pour ne pas générer d'erreur.
 
 ---
 
@@ -103,4 +108,4 @@ Sofiane
 
 ---
 
-*Dernière mise à jour : [13-11-25]
+*Dernière mise à jour : [12-12-25]
