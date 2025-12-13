@@ -47,7 +47,9 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *Manipulation d'objet pour un affichage claire et structuré des places libres disponibles.
+
 https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
+
 https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674*
 
 ### 6. Séance 2 — Exception
@@ -61,7 +63,17 @@ https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189a
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+*Utilisation de fonction lambda pour le tri des places par étages et par id ligne 193
+
+https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+
+Filtre et générateur ligne 156
+
+https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
+
+Filtre lignes 66 à 75
+
+https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674*
 
 ---
 
