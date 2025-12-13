@@ -31,7 +31,8 @@ C'est le reste du groupe qui à été chargé de poser les questions au client e
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
+*Principes orienté-objet : définir, instancier et utiliser.*
+  
 *Utilisation régulière tout au long du projet
 
 https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
@@ -46,6 +47,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
+
 *Manipulation d'objet pour un affichage claire et structuré des places libres disponibles.
 
 https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
@@ -94,17 +96,26 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *Contribution au développement, aux tests, à la création de la console et à la réflexion autour des fonctionnalités du parking.*  
+
+- *Contribution au développement, aux tests, à la création de la console et à la réflexion autour des fonctionnalités du parking.* 
+ 
 - *Participation à la répartition des tâches via diverse réunion, à la coordination au sein du groupe et à la structure globale du projet.*
 
 ### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
+*Expliquer votre usage de Git :* 
+ 
 - *format de noms de commits*
+
 Nom des commit en fonction du rôle de celui-ci, accompagné par un message expliquant brièvement les ajouts/modifications réalisé.
+
 - *nombre de commits*  
+
 Commit réguliers tout au long du projet. 
+
 - *utilisation de branches* 
+
 Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci pour ne pas générer d'erreur. 
+
 - *autres éléments pertinents*
 
 ---
