@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Schweicher cyril*
+*Schweicher Cyril*
 
 ---
 
@@ -46,7 +46,9 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+*Manipulation d'objet pour un affichage claire et structuré des places libres disponibles.
+https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
+https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674*
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
@@ -113,4 +115,4 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 
 ---
 
-*Dernière mise à jour : [13-11-25]*
+*Dernière mise à jour : [13-12-25]*
