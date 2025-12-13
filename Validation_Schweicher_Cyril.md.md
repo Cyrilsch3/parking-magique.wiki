@@ -10,7 +10,7 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*En parallèle du cahier des charges de Gaspard, j'ai moi aussi crée un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en e basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*
+*En parallèle du cahier des charges de Gaspard, j'ai moi aussi crée un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en me basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*
   
 *Le reste du groupe à été chargé de relire et de corriger derrière moi pour être sur que notre cahier des charges était bien complet.*  
 
@@ -23,7 +23,7 @@ C'est le reste du groupe qui à été chargé de poser les questions au client e
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*Le diagramme UML à été fait par Thomas après que nous ayons eu une réflexion de groupe pour savoir ce qu'il allait contenir. nous nous sommes ensuite appelé en groupe pour valider le diagramme et corriger/améliorer certain points.*  
 **
 
 ---
