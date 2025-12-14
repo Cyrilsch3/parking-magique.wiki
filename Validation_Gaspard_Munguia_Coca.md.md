@@ -48,6 +48,9 @@ J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
 [MVP.py](https://github.com/Cyrilsch3/parking-magique/blob/main/MVP.py)
  j'ai crée ce fichier et travaille dessus de façon individuel afin de crée un code lisible pour vous uniquement dans un fichier que j'ai coder seul, toutes le code que vous voyez ici, sera implémentée dans le MVP principale. j'ai aussi pu faires des commit dans le MVP principale afin d'optimmiseret de rajouter du code. 
 
+ici j'optimise du code de base :
+https://github.com/Cyrilsch3/parking-magique/commit/02e5e6c76ae4490010b02700cdb7b9f25b4a932e 
+
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py*
