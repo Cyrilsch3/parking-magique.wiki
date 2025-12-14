@@ -53,7 +53,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9ca
 
 ### 7. Séance 2 — Avancé ATTENTION
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
+- *expressions régulières*  ATTENTION
 - *filtres et maps*  
 
 170
@@ -70,8 +70,8 @@ https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296
 
 https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
 
-- *générateurs (hors property)*  
-- *décorateurs*  
+- *générateurs (hors property)*  ATTENTION
+- *décorateurs*  ATTENTION
 *→ Ajouter trois liens GitHub correspondant.*
 
 ---
