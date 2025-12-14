@@ -50,6 +50,7 @@ J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
 
 ici j'optimise du code de base :
 https://github.com/Cyrilsch3/parking-magique/commit/02e5e6c76ae4490010b02700cdb7b9f25b4a932e 
+https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
