@@ -88,7 +88,9 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+*Création de test unitaire pour les fonctions prolonger_abonnement et  modifier_abonnement
+
+https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d*
 
 ---
 
