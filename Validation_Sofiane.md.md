@@ -27,7 +27,7 @@ J'ai également participé activement à la préparation / formulation des quest
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Base OO EXPLICATION
+### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
 https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
@@ -37,7 +37,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637
 
 SCREEN
 
-### 5. Séance 2 — Containers ATTENTION
+### 5. Séance 2 — Containers ATTENTION EXPLICATION
 
 https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
 
@@ -46,9 +46,10 @@ https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fd
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
-### 6. Séance 2 — Exception ATTENTION
+### 6. Séance 2 — Exception ATTENTION EXPLICATION
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9caaa5c46eeea77
 
 ### 7. Séance 2 — Avancé ATTENTION
 *Utilisation d’au moins trois fonctionnalités parmi :*  
