@@ -16,7 +16,7 @@
 > Et pour finir je me suis occupé de détailler tout les points d'intérêts du client
 
 *Les avez-vous relues, complétées et corrigées ?*
-> Je l'ai relue, complétée et rédigée, je me suis aussi occupé de modifier les remarques que le prof a pu faire lors de la première lecture.
+> Je l'ai relue, complétée et rédigée sur base du cachier de base de cyrile, je me suis aussi occupé de modifier les remarques que le prof a pu faire lors de la première lecture.
 
 *en bonus de cela je me suis permis d'établir aussi l'arborescence logique qu'on pourrait utiliser pour mettre en place le code du Project.*
   
@@ -37,7 +37,7 @@
 
 *(Contenu et qualité suffisants.)*
 
-J'ai aussi crée le user sotry et l'épic a moi seul. sans aide du groupe : *[User story / epic ](./User_Epic.md)*
+J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
 
 ---
 
