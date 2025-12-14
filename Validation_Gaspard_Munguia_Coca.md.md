@@ -109,6 +109,13 @@ j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard 
 
 les exceptions ce trouve ici principalement dans le terminal et dans la console, pour éviter les erreurs de type EOFError (si aucune entrée est donnée pour éviter un gros message d'erreur en console et une fin propre du programme. 
 
+ici j'ai optimisée le code et crée de nouvelles exceptions en cas d'annulation d'input par l'admin du système avec la fonction : 
+```python
+except (KeyboardInterrupt, EOFError):
+print("\nAnnulation de la saisie.")
+```
+https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b 
+
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
