@@ -55,7 +55,21 @@ https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9ca
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
 - *filtres et maps*  
-- *fonctions lambda*  
+
+170
+
+https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
+
+- *fonctions lambda*
+
+228 + chercher
+
+https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b
+
+190
+
+https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
+
 - *générateurs (hors property)*  
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
