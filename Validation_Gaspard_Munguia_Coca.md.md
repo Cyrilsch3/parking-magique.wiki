@@ -95,7 +95,10 @@ class Abonne:
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+
 Pour stocker pour l'instant mes données comme les places de parking ou des clients, ou des tarifs, j'utilise des liste de données, elle seront remplacer plus tard par une base de donnée en liteSQL.
+
+j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard mais pour l'instant non pertinent : https://github.com/Cyrilsch3/parking-magique/commit/ea3494bc7f19d3ad19f89cd9f6444a26fe20fdd6 
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
