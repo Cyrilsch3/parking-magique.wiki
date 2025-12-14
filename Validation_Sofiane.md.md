@@ -27,13 +27,15 @@ J'ai également participé activement à la préparation / formulation des quest
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Base OO ATTENTION
+### 3. Séance 1 — Base OO EXPLICATION
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
 
-### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
 https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
+
+### 4. Séance 2 — @property ATTENTION SCREEN
+*@property : utilisation des getters et setters.*  
+
+SCREEN
 
 ### 5. Séance 2 — Containers ATTENTION
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
