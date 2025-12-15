@@ -30,7 +30,7 @@ J'ai également participé activement à la préparation / formulation des quest
 ### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
-````python
+```python
 
     @property
     def nom(self):
