@@ -46,15 +46,16 @@ J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 [MVP.py](https://github.com/Cyrilsch3/parking-magique/blob/main/MVP.py)
- j'ai crée ce fichier et travaille dessus de façon individuel afin de crée un code lisible pour vous uniquement dans un fichier que j'ai coder seul, toutes le code que vous voyez ici, sera implémentée dans le MVP principale. j'ai aussi pu faires des commit dans le MVP principale afin d'optimmiseret de rajouter du code. 
+j'ai crée ce fichier et travaille dessus de façon individuel afin de crée un code lisible pour vous uniquement dans un fichier que j'ai coder seul, toutes le code que vous voyez ici, sera implémentée dans le MVP principale. j'ai aussi pu faires des commit dans le MVP principale afin d'optimmiseret de rajouter du code. 
 
 ici j'optimise du code de base :
-https://github.com/Cyrilsch3/parking-magique/commit/02e5e6c76ae4490010b02700cdb7b9f25b4a932e 
-https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b
+
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/02e5e6c76ae4490010b02700cdb7b9f25b4a932e)
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py*
+* [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py) 
 
 ```python
 class Abonne:
@@ -98,15 +99,15 @@ class Abonne:
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+* [Commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
 
 Pour stocker pour l'instant mes données comme les places de parking ou des clients, ou des tarifs, j'utilise des liste de données, elle seront remplacer plus tard par une base de donnée en liteSQL.
 
-j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard mais pour l'instant non pertinent : https://github.com/Cyrilsch3/parking-magique/commit/ea3494bc7f19d3ad19f89cd9f6444a26fe20fdd6 
+j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard mais pour l'instant non pertinent : * [commit](https://github.com/Cyrilsch3/parking-magique/commit/ea3494bc7f19d3ad19f89cd9f6444a26fe20fdd6)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+* [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
 
 les exceptions ce trouve ici principalement dans le terminal et dans la console, pour éviter les erreurs de type EOFError (si aucune entrée est donnée pour éviter un gros message d'erreur en console et une fin propre du programme. 
 
@@ -115,19 +116,19 @@ ici j'ai optimisée le code et crée de nouvelles exceptions en cas d'annulation
 except (KeyboardInterrupt, EOFError):
 print("\nAnnulation de la saisie.")
 ```
-https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
-- *filtres et maps* 
+- *filtres et maps* :  
 --> dans le code ajouter suivant : 
 ```python
         for row in rows:
             message = " | ".join(map(str, row))
             print(f"Données : {message}")
 ```
-Ajouter lors du commit : https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de
+Ajouter lors du commit :  * [commit](https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de)
 j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transformer en liste
 
 - *fonctions lambda*  
@@ -142,7 +143,7 @@ j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transform
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*[→ Ajouter le lien GitHub correspondant.](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)*
+* [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
 ici les deux spécification pertinent ce trouvent dans : la fonction réserver qui ce trouve dans la casse Place; celle-ci renvoie true/false sur base du résultat :
 
 ```python 
@@ -165,7 +166,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
             return False
 ``` 
 
-[Pour les tests unitaires voici mes deux tests unitaires](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
+* [commit](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
 
 
 ---
@@ -179,7 +180,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  les commits ont été fait via githubDesktop, et ont presque toujours un nom et une description ex : https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b
+- *format de noms de commits*  les commits ont été fait via githubDesktop, et ont presque toujours un nom et une description ex : *[commit]https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b
 - *nombre de commits*  j'ai durant le project pu faire un totale de 29 commits 
 - *utilisation de branches*  j'ai coder principalment dans le main dans la branche de la DB et dans le branche du Gaspard-MVP
 - *autres éléments pertinents* j'ai pu ajouter un totale de 5000 lignes de codes et remplacer 6000 lignes j'ai fait de l'optimisation de de l'ajout (ces valeurs sont des valeurs avant que la base de donnée soit fini je penses que elle vont exploser avec le temps)  
@@ -192,7 +193,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
 - *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
+- *Réalisation particulièrement intéressante* → * [commit]https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
 - *Explications claires et structurées*  
 - *Description sous forme de User Story* --> [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
 
@@ -200,9 +201,9 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 - *Application communiquant via des sockets*  
 - *Application exploitant une base de données*  
 Une base de donnée a été crée voici le lien des différent commits que j'ai pu faire : 
---> https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
---> https://github.com/Cyrilsch3/parking-magique/commit/727224775fa94b9a520186939282b7aed82a801b
---> https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de 
+--> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
+--> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/727224775fa94b9a520186939282b7aed82a801b
+--> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de 
 
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
@@ -216,4 +217,4 @@ Une base de donnée a été crée voici le lien des différent commits que j'ai 
 
 ---
 
-*Dernière mise à jour : [03/12/2025]*
+*Dernière mise à jour : [15/12/2025]*
