@@ -35,7 +35,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637
 ### 4. Séance 2 — @property ATTENTION SCREEN
 *@property : utilisation des getters et setters.*  
 
-Nom :
+Nom (405):
 
 ```python
     @property
@@ -49,7 +49,7 @@ Nom :
         self._nom = value.strip().title()
 ```
 
-Prénom : 
+Prénom (415): 
 
 ```python
     @property
@@ -63,7 +63,7 @@ Prénom :
         self._prenom = value.strip().title()
 ```
 
-Plaque : 
+Plaque (426): 
 
 ```python
     @property
@@ -77,7 +77,7 @@ Plaque :
         self._plaque = value.strip().upper()
 ```
 
-Duree : 
+Duree (436): 
 
 ```python
 
@@ -92,7 +92,7 @@ Duree :
         self._duree = value
 ```
 
-Date_debut : 
+Date_debut (447): 
 
 ```python
 
@@ -109,7 +109,7 @@ Date_debut :
         self._date_debut = value
 ```
 
-Place : 
+Place (460): 
 
 ```python
 
