@@ -126,9 +126,28 @@ https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637
 
 ### 5. Séance 2 — Containers ATTENTION EXPLICATION
 
-https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
+Place(21): 
 
-22 et 27 
+```Python
+
+    Parking.set_places([])
+    for p in data.get("places", []):
+        place = Place(p["etage"], p["zone"], p["numero"], p["type_place"], p.get("plaque"))
+        if p.get("temp"): place.temp = datetime.fromisoformat(p["temp"])
+```
+
+Abonnement(27): 
+
+```python
+    Parking.set_abonnements([])
+    for a in data.get("abonnements", []):
+        Abonnement(a["nom"], a["prenom"], a["plaque"], a["duree"],
+                   datetime.fromisoformat(a["date_debut"]).date(),
+                   a.get("place"))
+```
+
+https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
+ 
 
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
