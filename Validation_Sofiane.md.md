@@ -167,13 +167,9 @@ https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15
 
 - *fonctions lambda*
 
-228 + chercher
+Voir ligne 228 
 
 https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b
-
-190
-
-https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
 
 - *générateurs (hors property)*  ATTENTION
 - *décorateurs*  ATTENTION
