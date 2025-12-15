@@ -122,7 +122,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e4
 - *expressions régulières*  
 - *filtres et maps* 
 --> dans le code ajouter suivant : 
-```Phyton 
+```python
         for row in rows:
             message = " | ".join(map(str, row))
             print(f"Données : {message}")
