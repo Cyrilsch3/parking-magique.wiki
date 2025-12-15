@@ -30,8 +30,14 @@ J'ai également participé activement à la préparation / formulation des quest
 ### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
-```python
+https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
+### 4. Séance 2 — @property ATTENTION SCREEN
+*@property : utilisation des getters et setters.*  
+
+Nom :
+
+```python
     @property
     def nom(self):
         return self._nom
@@ -42,6 +48,8 @@ J'ai également participé activement à la préparation / formulation des quest
             raise ValueError("nom invalide")
         self._nom = value.strip().title()
 ```
+
+Prénom : 
 
 ```python
     @property
@@ -55,6 +63,8 @@ J'ai également participé activement à la préparation / formulation des quest
         self._prenom = value.strip().title()
 ```
 
+Plaque : 
+
 ```python
     @property
     def plaque(self):
@@ -66,6 +76,8 @@ J'ai également participé activement à la préparation / formulation des quest
             raise ValueError("plaque invalide")
         self._plaque = value.strip().upper()
 ```
+
+Duree : 
 
 ```python
 
@@ -79,6 +91,8 @@ J'ai également participé activement à la préparation / formulation des quest
             raise ValueError("duree doit être un entier positif (mois)")
         self._duree = value
 ```
+
+Date_debut : 
 
 ```python
 
@@ -95,6 +109,8 @@ J'ai également participé activement à la préparation / formulation des quest
         self._date_debut = value
 ```
 
+Place : 
+
 ```python
 
     @property
@@ -106,13 +122,6 @@ J'ai également participé activement à la préparation / formulation des quest
         self._place = value
 ```
 
-
-https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
-
-### 4. Séance 2 — @property ATTENTION SCREEN
-*@property : utilisation des getters et setters.*  
-
-SCREEN
 
 ### 5. Séance 2 — Containers ATTENTION EXPLICATION
 
