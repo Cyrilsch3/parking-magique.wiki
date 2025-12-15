@@ -122,11 +122,9 @@ Mise en œuvre de plusieurs concepts avancés :
 ### Mon apport au projet  
 
 - **En pratique :**  
-  Contribution au développement, aux tests, à la création des classes et à la réflexion autour des fonctionnalités du parking.
-
+Impliqué dès le début du projet, j’ai participé à la communication avec le client, à la réflexion sur les tâches à réaliser, à l’ébauche des classes, fonctions et de l’interface graphique, ainsi qu’à la relecture et correction du code pour assurer sa qualité et sa cohérence.
 - **Dans l’organisation :**  
-  Participation à la répartition des tâches, à la coordination au sein du groupe et à la structure globale du projet.
-
+Participation à l’organisation des appels de groupe, à la répartition des tâches et à la coordination au sein de l’équipe, afin d’assurer une communication efficace et une progression cohérente du projet.
 ---
 
 ## **10. Séance 3 — Git**
@@ -134,14 +132,11 @@ Mise en œuvre de plusieurs concepts avancés :
 ### Utilisation de Git
 
 - **Format des messages de commit :**  
-  Messages courts, clairs et centrés sur une action précise.
-
+Au début, mes messages de commit étaient peu clairs et je faisais de gros commits à la fin de mes sessions. Par la suite, j’ai adopté des commits plus réguliers avec des messages précis. Je ne maîtrisais pas encore l’usage de .gitignore, ce qui générait de nombreux commits inutiles ; j’ai ensuite résolu ce problème en ignorant tous les fichiers .json.
 - **Nombre de commits :**  
-  Commits réguliers tout au long de l’avancement du projet.
-
+67 commits réalisés avec 3 comptes différents, car au début du projet je ne maîtrisais pas encore l’usage de Git et n’étais pas sûr du compte utilisé.
 - **Branches :**  
-  Utilisation des branches pour isoler certaines fonctionnalités avant fusion.
-
+Nous n’avons pas utilisé de branches par crainte de conflits importants, dont nous ne savions pas comment gérer la résolution.
 - **Autres éléments :**  
   Participation active à la gestion collaborative du dépôt.
 ---
