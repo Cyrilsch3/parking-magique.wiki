@@ -120,7 +120,16 @@ https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e4
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
-- *filtres et maps*  
+- *filtres et maps* 
+--> dans le code ajouter suivant : 
+```Phyton 
+        for row in rows:
+            message = " | ".join(map(str, row))
+            print(f"Données : {message}")
+```
+Ajouter lors du commit : https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de
+j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transformer en liste
+
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
@@ -183,9 +192,9 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
 - *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
+- *Réalisation particulièrement intéressante* → https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
 - *Explications claires et structurées*  
-- *Description sous forme de User Story*
+- *Description sous forme de User Story* --> [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
 
 ### *Exemples supplémentaires possibles :*
 - *Application communiquant via des sockets*  
