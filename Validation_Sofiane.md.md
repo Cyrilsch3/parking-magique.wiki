@@ -207,9 +207,8 @@ faire 2 test unitaire sur calculer prix dans : test_unitaire_thomas.py
 
 À RÉÉCRIRE 
 
-- (J’ai contribué activement au développement de l’application, notamment à la création de l’interface graphique (GUI) avec l'aide de l'ia ainsi qu’aux phases de tests afin de vérifier le bon fonctionnement des différentes fonctionnalités.
-J’ai également participé à l’optimisation des classes Tarif et Parking, en améliorant leur logique et leur organisation pour rendre le code plus efficace et plus lisible.)
-  
+-
+ 
 - J’ai pris part aux réunions de groupe visant à organiser le travail et à répartir les tâches entre les membres. J’ai également contribué à la coordination de l’équipe et à la réflexion globale du projet pour avoir une progression cohérente et efficace.
 
 ### 10. Séance 3 — Git ATTENTION
