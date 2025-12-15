@@ -180,10 +180,11 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  les commits ont été fait via githubDesktop, et ont presque toujours un nom et une description ex : *[commit]https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b
-- *nombre de commits*  j'ai durant le project pu faire un totale de 29 commits 
+- *format de noms de commits*  les commits ont été fait via githubDesktop, et ont presque toujours un nom et une description ex : 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b)
+- *nombre de commits*  j'ai durant le project pu faire un totale de 50 commits 
 - *utilisation de branches*  j'ai coder principalment dans le main dans la branche de la DB et dans le branche du Gaspard-MVP
-- *autres éléments pertinents* j'ai pu ajouter un totale de 5000 lignes de codes et remplacer 6000 lignes j'ai fait de l'optimisation de de l'ajout (ces valeurs sont des valeurs avant que la base de donnée soit fini je penses que elle vont exploser avec le temps)  
+- *autres éléments pertinents* j'ai pu ajouter un totale de 7000lignes de codes et remplacer 6000 lignes j'ai fait de l'optimisation de de l'ajout (ces valeurs sont des valeurs avant que la base de donnée soit fini je penses que elle vont exploser avec le temps)  
 
 ---
 
@@ -193,17 +194,20 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
 - *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → * [commit]https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
+- *Réalisation particulièrement intéressante* → * [commit](https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706)
 - *Explications claires et structurées*  
-- *Description sous forme de User Story* --> [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
+- *Description sous forme de User Story* --> * [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
 
 ### *Exemples supplémentaires possibles :*
 - *Application communiquant via des sockets*  
 - *Application exploitant une base de données*  
 Une base de donnée a été crée voici le lien des différent commits que j'ai pu faire : 
---> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706
---> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/727224775fa94b9a520186939282b7aed82a801b
---> * [commit]https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de 
+
+--> * [commit](https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706)
+
+--> * [commit](https://github.com/Cyrilsch3/parking-magique/commit/727224775fa94b9a520186939282b7aed82a801b)
+
+--> * [commit](https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de)
 
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
