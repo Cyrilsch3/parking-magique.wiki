@@ -43,6 +43,70 @@ J'ai également participé activement à la préparation / formulation des quest
         self._nom = value.strip().title()
 ```
 
+```python
+    @property
+    def prenom(self):
+        return self._prenom
+
+    @prenom.setter
+    def prenom(self, value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("prenom invalide")
+        self._prenom = value.strip().title()
+```
+
+```python
+    @property
+    def plaque(self):
+        return self._plaque
+
+    @plaque.setter
+    def plaque(self, value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("plaque invalide")
+        self._plaque = value.strip().upper()
+```
+
+```python
+
+    @property
+    def duree(self):
+        return self._duree
+
+    @duree.setter
+    def duree(self, value):
+        if not isinstance(value, int) or value <= 0:
+            raise ValueError("duree doit être un entier positif (mois)")
+        self._duree = value
+```
+
+```python
+
+    @property
+    def date_debut(self):
+        return self._date_debut
+
+    @date_debut.setter
+    def date_debut(self, value):
+        if isinstance(value, datetime):
+            value = value.date()
+        if not isinstance(value, date):
+            raise TypeError("date_debut doit être une date")
+        self._date_debut = value
+```
+
+```python
+
+    @property
+    def place(self):
+        return self._place
+
+    @place.setter
+    def place(self, value):
+        self._place = value
+```
+
+
 https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
 ### 4. Séance 2 — @property ATTENTION SCREEN
