@@ -32,7 +32,7 @@ J'ai également participé activement à la préparation / formulation des quest
 
 https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
-### 4. Séance 2 — @property ATTENTION SCREEN
+### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 
 Nom (405):
@@ -124,7 +124,9 @@ Place (460):
 
 https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
-### 5. Séance 2 — Containers ATTENTION EXPLICATION
+### 5. Séance 2 — Containers
+
+*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).* 
 
 Place(21): 
 
@@ -148,9 +150,6 @@ Abonnement(27):
 
 https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
  
-
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
 
 ### 6. Séance 2 — Exception ATTENTION EXPLICATION
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
