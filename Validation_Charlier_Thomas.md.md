@@ -27,7 +27,7 @@
 - Réflexion de groupe afin d’obtenir une modélisation plus cohérente et complète du système.
 
 - Finalisation du diagrame UML final en groupe 
-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/63bfdeec7b5672aa0be918884bada7d8206034c8)
+![Diagrame UML finale](https://raw.githubusercontent.com/Cyrilsch3/parking-magique/63bfdeec7b5672aa0be918884bada7d8206034c8/Diagrame_UML.png)
 
 ---
 
