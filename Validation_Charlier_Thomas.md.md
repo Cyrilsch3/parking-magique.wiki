@@ -23,7 +23,7 @@
 ## **2. Séance 1 — Diagramme UML**
 
 - Première conception d’un diagramme UML basé sur ma compréhension initiale du projet.  
-  ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/diagrame.png)  
+  ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/diagrame.png?raw=true)  
 - Réflexion de groupe afin d’obtenir une modélisation plus cohérente et complète du système.
 
 ---
