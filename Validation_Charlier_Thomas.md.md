@@ -26,6 +26,9 @@
   ![diagramme UML](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/diagrame.png?raw=true)  
 - Réflexion de groupe afin d’obtenir une modélisation plus cohérente et complète du système.
 
+- Finalisation du diagrame UML final en groupe 
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/63bfdeec7b5672aa0be918884bada7d8206034c8)
+
 ---
 
 # Écrire une application Python suivant les bonnes pratiques de programmation
