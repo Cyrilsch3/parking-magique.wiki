@@ -35,6 +35,12 @@
 
 <img width="1231" height="770" alt="Capture d&#39;écran 2025-11-17 200809" src="https://github.com/user-attachments/assets/73fe6714-a8ee-4cfd-bbf2-3b589585c7fc" />
 
+
+En outre voici le Diagramme UML finale je me suis occupé de la classe "places" et j'ai finaliser les méthodes les connections  : 
+
+<img width="574" height="1059" alt="Diagrame_UML" src="https://github.com/user-attachments/assets/0dfb45a9-fe2d-4591-888b-d16685da0108" />
+
+
 *(Contenu et qualité suffisants.)*
 
 J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
