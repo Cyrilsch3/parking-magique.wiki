@@ -29,7 +29,6 @@ Nous sommes arrivés au résultat suivant :
 
 <img width="524" height="958" alt="image" src="https://github.com/user-attachments/assets/ba088ebc-9c7b-4f73-9391-a82f1880c5cd" />
  
-**
 
 ---
 
@@ -40,10 +39,10 @@ Nous sommes arrivés au résultat suivant :
   
 *Utilisation régulière tout au long du projet
 
-https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
-
-https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f*
-
+[text](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
+)
+[text](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f*
+)
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *J'ai été responsable de l'amélioration et la conception de la classe tarif. 
