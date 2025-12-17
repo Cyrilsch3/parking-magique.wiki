@@ -48,26 +48,32 @@ Nous sommes arrivés au résultat suivant :
 *@property : utilisation des getters et setters.*  
 *J'ai été responsable de l'amélioration et la conception de la classe tarif. 
 
-https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6*
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
+)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 
 *Manipulation d'objet pour un affichage claire et structuré des places libres disponibles.
 
-https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
+)
 
-https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674*
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans le GUI et la console.
 
-https://github.com/Cyrilsch3/parking-magique/commit/edb3f6ac9a22b5092b9b4a2f9780e71896969233
+[commit 1](https://github.com/Cyrilsch3/parking-magique/commit/edb3f6ac9a22b5092b9b4a2f9780e71896969233
+)
 
-https://github.com/Cyrilsch3/parking-magique/commit/30d57ae010e370ef46bbb26e93df57163532ac81
+[commit 2](https://github.com/Cyrilsch3/parking-magique/commit/30d57ae010e370ef46bbb26e93df57163532ac81
+)
 
-https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77007ea8586ea9*
+[commit 3](https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77007ea8586ea9
+)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -77,22 +83,24 @@ https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77
 - *générateurs (hors property)*  
 - *décorateurs*  
 
-*Utilisation de fonction lambda pour le tri des places par étages et par id ligne 193
+*Utilisation de fonction lambda pour le tri des places par étages et par id
 
-https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+[ligne 193](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+)
+Filtre et générateur
 
-Filtre et générateur ligne 156
+[ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
+)
 
-https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
+Filtre 
 
-Filtre lignes 66 à 75
+[ligne 66 à 75](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+)
 
-https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
+Décorateur
 
-Décorateur ligne 112, 122, 138 et 153
-
-https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6*
----
+[ligne 112, 122, 138 et 153](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
+)---
 
 ## Valider le code produit
 
@@ -101,8 +109,8 @@ https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b
 *Deux tests unitaires pertinents.*  
 *Création de test unitaire pour les fonctions prolonger_abonnement et  modifier_abonnement
 
-https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d*
-
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d
+)
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
@@ -158,4 +166,4 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 ---
 
-*Dernière mise à jour : [13-12-25]*
+*Dernière mise à jour : [17-12-25]*
