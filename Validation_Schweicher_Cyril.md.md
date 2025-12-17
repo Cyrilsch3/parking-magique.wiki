@@ -39,9 +39,10 @@ Nous sommes arrivés au résultat suivant :
   
 *Utilisation régulière tout au long du projet
 
-[text](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
+[Création de l'interface en ligne de commande](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
 )
-[text](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f*
+
+[text](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
 )
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
