@@ -23,7 +23,12 @@ C'est le reste du groupe qui à été chargé de poser les questions au client e
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*Le diagramme UML à été fait par Thomas après que nous ayons eu une réflexion de groupe pour savoir ce qu'il allait contenir. nous nous sommes ensuite appelé en groupe pour valider le diagramme et corriger/améliorer certain points.*  
+Le diagramme UML à été réalisé en groupe, durant un appel. Ma partie à été celle de la classe abonnement.
+
+Nous sommes arrivés au résultat suivant : 
+
+<img width="524" height="958" alt="image" src="https://github.com/user-attachments/assets/ba088ebc-9c7b-4f73-9391-a82f1880c5cd" />
+ 
 **
 
 ---
