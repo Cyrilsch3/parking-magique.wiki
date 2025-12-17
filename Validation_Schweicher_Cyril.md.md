@@ -87,6 +87,7 @@ Nous sommes arrivés au résultat suivant :
 
 [ligne 193](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
 )
+
 Filtre et générateur
 
 [ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
@@ -109,9 +110,9 @@ Décorateur
 *Deux tests unitaires pertinents.*  
 *Création de test unitaire pour les fonctions prolonger_abonnement et  modifier_abonnement
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d
-)
----
+*[commit](https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d
+)*
+
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
