@@ -14,7 +14,7 @@
   
 *Le reste du groupe à été chargé de relire et de corriger derrière moi pour être sur que notre cahier des charges était bien complet.*  
 
-*https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charge1.docx*
+[lien cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charge1.docx)
 
 C'est le reste du groupe qui à été chargé de poser les questions au client et j'ai relu la conversation puis poser certaine question supplémentaire à ce dernier pour pouvoir rédiger le cahier des charges.
 
