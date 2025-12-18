@@ -134,16 +134,21 @@ Mise en œuvre de plusieurs concepts avancés :
   [Commit](https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b)
 
 - Décorateurs :  
-  [Commit](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
-  Lignes : 28, 41, 54, ...
+  [Commit](https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142)  
+  Lignes : 28
 ```python 
-@etage.setter
-    def etage(self, value):
-        if confirmation(f"Voulez-vous vraiment changer l'étage de {self.__etage} à {value} ?"):
-            self.__etage = value
-            print(f"Étage changé en {value}")
-        else:
-            print("Rien n'a changé")
+    @classmethod
+    def abonnements(cls):
+        return cls._abonnements[:]
+
+    @classmethod
+    def set_abonnements(cls, value):
+        if not isinstance(value, list):
+            raise TypeError("Parking.abonnements doit être une liste.")
+        for elem in value:
+            if not isinstance(elem, Abonnement):
+                raise TypeError("Parking.abonnements ne peut contenir que des objets de type Abonnement.")
+        cls._abonnements = value
 ```
 
 
