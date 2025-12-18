@@ -156,7 +156,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fd
 ### 6. Séance 2 — Exception 
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-J'avais créé une exception avec comme intention de catcher l'erreur et pouvoir différentier les erreurs.
+création exception
 
 https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9caaa5c46eeea77
 
