@@ -42,8 +42,8 @@ Principes orientés objet : définition, instanciation, utilisation de classes.
 ## **4. Séance 2 — @property**
 
 Utilisation des décorateurs `@property` pour créer getters et setters propres.  
-- [Commit principal](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/diagrame.png)  
-- Même lien qu'au-dessus, il y en a plusieurs partout dans le code.
+- [Commit lignes 76 à 86](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
+
 
 ## **5. Séance 2 — Containers**
 
