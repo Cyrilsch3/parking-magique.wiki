@@ -51,6 +51,14 @@ class Abonnement:
         self.date_debut = date_debut or datetime.today().date()  # date actuelle par défaut
 ```
 - [Instance lignes 284 à 289 et 304 à 312](https://github.com/Cyrilsch3/parking-magique/commit/aac5ccbfc9a66e3ab55be5bd4455c87b25fed0aa#diff-087a8e65b7a2587ac7ac43f50eba3e369eda6f35a71a5868872726549e64ff6aR14-R284)
+```python
+ for i in places_tableau:
+        temp = Place(etage= i[0], #l'instance est ici 
+                     zone = i[1],
+                     numero = i[2],
+                     type = i[3],
+                     plaque = None)
+```
 
 ## **4. Séance 2 — @property**
 
