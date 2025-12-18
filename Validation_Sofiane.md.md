@@ -201,11 +201,8 @@ https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296
 
 ### 8. Séance 3 — Spécifications et tests unitaires ATTENTION
 
-faire 2 test unitaire sur calculer prix dans : test_unitaire_thomas.py
+EN COURS 
 
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
 
 ---
 
