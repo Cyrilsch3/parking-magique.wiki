@@ -33,7 +33,6 @@ J'ai également participé activement à la préparation / formulation des quest
 ### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
-https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
