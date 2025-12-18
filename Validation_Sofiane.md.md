@@ -221,15 +221,11 @@ faire 2 test unitaire sur calculer prix dans : test_unitaire_thomas.py
 - J’ai pris part aux réunions de groupe visant à organiser le travail et à répartir les tâches entre les membres. J’ai également contribué à la coordination de l’équipe et à la réflexion globale du projet pour avoir une progression cohérente et efficace.
 
 ### 10. Séance 3 — Git ATTENTION
-*Expliquer votre usage de Git :*
 
-*format de noms de commits*
 Nom des commit en fonction du rôle de celui-ci + explication sur se qu'il fait (pas tout le temps respecté)
 
-*nombre de commits*
-Commit réguliers tout au long du projet.
+Nombre de commit moins élevé mais contenu volumineux, j'avais comme mauvaise habitude surtout au début du projet de vouloir faire des commit uniquement lorsque j'ai entièrement fini ma tache voir plusieurs tache volumineux, ce qui fait que j'avais parfois beaucoup de conflit. j'ai au fur et à mesure compris que des commit plus court (dans le temps et dans le volume) était plus judicieux.
 
-utilisation de branches
 Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci pour ne pas générer d'erreur.
 
 ---
