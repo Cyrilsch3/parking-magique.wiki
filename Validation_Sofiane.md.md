@@ -196,6 +196,8 @@ https://github.com/Cyrilsch3/parking-magique/commit/ebbba0db6b68f4c884887ac5f1d2
 
 https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
 
+Sorted => trie
+
 - *fonctions lambda*
 
      Voir ligne 228 
