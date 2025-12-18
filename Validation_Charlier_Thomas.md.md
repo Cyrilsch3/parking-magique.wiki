@@ -42,7 +42,19 @@ Principes orientés objet : définition, instanciation, utilisation de classes.
 ## **4. Séance 2 — @property**
 
 Utilisation des décorateurs `@property` pour créer getters et setters propres.  
-- [Commit lignes 76 à 86](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
+- [Commit lignes 76 à 86](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c) 
+```python
+    @property
+    def plaque(self):
+        return self._plaque
+    
+    @plaque.setter
+    def plaque(self, value):
+        if self._plaque is None:
+            self._plaque = value
+        else :
+            print("Place non libre")
+``` 
 
 
 ## **5. Séance 2 — Containers**
