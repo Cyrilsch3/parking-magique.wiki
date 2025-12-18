@@ -34,7 +34,7 @@ de la mettre en place et de la faire fonctionner selon les besoin et les nécess
 #### 1.1 Cahier des Charges
 *Exprime un besoin client de manière claire et précise.*
 
-[Lien vers le cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Cahier%20des%20charges%20DEV2.pdf)
+[Lien vers le cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/Cahier%20des%20charge1.docx.pdf)
 
 #### Voici notre User story et notre Epic pour le project
 - *[User story / epic ](./User_Epic.md)*
