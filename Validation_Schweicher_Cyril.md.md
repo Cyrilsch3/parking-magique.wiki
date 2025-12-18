@@ -66,13 +66,10 @@ Nous sommes arrivés au résultat suivant :
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans le GUI et la console.
 
-[commit 1](https://github.com/Cyrilsch3/parking-magique/commit/edb3f6ac9a22b5092b9b4a2f9780e71896969233
+[Création de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/edb3f6ac9a22b5092b9b4a2f9780e71896969233
 )
 
-[commit 2](https://github.com/Cyrilsch3/parking-magique/commit/30d57ae010e370ef46bbb26e93df57163532ac81
-)
-
-[commit 3](https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77007ea8586ea9
+[Utilisation de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77007ea8586ea9
 )
 
 ### 7. Séance 2 — Avancé
