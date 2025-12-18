@@ -140,6 +140,14 @@ Place(21):
         if p.get("temp"): place.temp = datetime.fromisoformat(p["temp"])
 ```
 
+On vide complètement la liste des places du parking puis on parcourt toutes les places contenues dans data["places"] (si rien on use liste []) 
+
+Crée un objet Place avec les paramètre obligatoire
+
+On vérifie si temp existe (clé) => Convertit la chaîne ISO ("YYYY-MM-DDTHH:MM:SS") en objet datetime
+
+Assigne cette date à l’attribut temp de la place
+
 Abonnement(27): 
 
 ```python
@@ -149,6 +157,14 @@ Abonnement(27):
                    datetime.fromisoformat(a["date_debut"]).date(),
                    a.get("place"))
 ```
+
+datetime.fromisoformat(a["date_debut"]).date() : 
+
+- Je convertit une date ISO ("YYYY-MM-DD")
+
+- j'extrait uniquement la date (sans heure)
+
+
 
 https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
  
