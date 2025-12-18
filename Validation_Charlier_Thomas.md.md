@@ -195,7 +195,7 @@ Nous n’avons pas utilisé de branches par crainte de conflits importants, dont
 
 - **Ajout d'un système de sauvegarde en .json, avec aide de l'ia pour recharger par la suite les données**  
 [Commit](https://github.com/Cyrilsch3/parking-magique/commit/fe32eadcd879be26d10bb742c20bbe741e5136bd#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100)
-[Exemple de fichier JSON](https://github.com/Cyrilsch3/parking-magique/commit/fe32eadcd879be26d10bb742c20bbe741e5136bd#diff-fbbfb2fdee624090ce2f7432a73dd88af171f94ad5df98d40f213681e6b6c340)
+[Exemple de fichier JSON](https://github.com/Cyrilsch3/parking-magique/blob/fe32eadcd879be26d10bb742c20bbe741e5136bd/parking_2025-12-07_01-41-59.json)
 
 - **Premiere version du GUI avec aide de l'ia pour les imports a utiliser et les explications sur la manière de faire**  
 [Commit](https://github.com/Cyrilsch3/parking-magique/commit/869e76e7af78c4a1584e87033c7e4c444302e154)
