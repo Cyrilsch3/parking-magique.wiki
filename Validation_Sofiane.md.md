@@ -154,10 +154,16 @@ Abonnement(27):
 https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
  
 
-### 6. Séance 2 — Exception ATTENTION EXPLICATION
+### 6. Séance 2 — Exception 
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
+J'avais créé une exception avec comme intention de catcher l'erreur et pouvoir différentier les erreurs.
+
 https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9caaa5c46eeea77
+
+Je suis finalement revenu à une simple exception. correction : 
+
+https://github.com/Cyrilsch3/parking-magique/commit/ebbba0db6b68f4c884887ac5f1d2d2c8c1d2ef58
 
 ### 7. Séance 2 — Avancé ATTENTION
 
