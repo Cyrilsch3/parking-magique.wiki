@@ -136,6 +136,15 @@ Mise en œuvre de plusieurs concepts avancés :
 - Décorateurs :  
   [Commit](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
   Lignes : 28, 41, 54, ...
+```python 
+@etage.setter
+    def etage(self, value):
+        if confirmation(f"Voulez-vous vraiment changer l'étage de {self.__etage} à {value} ?"):
+            self.__etage = value
+            print(f"Étage changé en {value}")
+        else:
+            print("Rien n'a changé")
+```
 
 
 
