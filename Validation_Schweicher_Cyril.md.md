@@ -116,9 +116,20 @@ Décorateur
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 
-- *Contribution au développement, aux tests, à la création de la console et à la réflexion autour des fonctionnalités du parking.* 
+- *Contribution au développement, aux tests, à la création de la console et à la réflexion autour des foncti onnalités du parking.* 
  
 - *Participation à la répartition des tâches via diverse réunion, à la coordination au sein du groupe et à la structure globale du projet.*
+
+- *Création d'un cahier des charges, puis vu que Gaspard avait fait le sien de son côté, j'ai mis les deux ensembles en suivant l'exemple du 'Cahier des charges modèle officiel' qui se trouve dans le cours.*
+
+- *Création de l'interface en ligne de commande, le menu et les différentes fonction qui vont y être associées sans implémenter les classes au début. Puis j'ai implémenter toutes la partie abonnement dans le menu en console (création/modif/prolongation)*
+
+- *Création du diagramme UML en groupe dont ma partie à été celle de la classe abonnement*
+
+- *Création de la classe tarif, définition des différentes méthodes qui la compose*
+
+- *Pour le GUI, il à d'abord été généré par l'usage de l'IA (chatgpt) puis j'ai été chargé d'améliorer la partie abonnement dans ce dernier.*
+
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :* 
