@@ -36,7 +36,7 @@
 ## **3. Séance 1 — Base OO**
 
 Principes orientés objet : définition, instanciation, utilisation de classes.  
-- [Définition des classes](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
+- [Définition des classes ligne 12](https://github.com/Cyrilsch3/parking-magique/commit/c05786087b7259f318f0fa9bdd2af54e3462668c)  
 - [Instance lignes 284 à 289 et 304 à 312](https://github.com/Cyrilsch3/parking-magique/commit/aac5ccbfc9a66e3ab55be5bd4455c87b25fed0aa#diff-087a8e65b7a2587ac7ac43f50eba3e369eda6f35a71a5868872726549e64ff6aR14-R284)
 
 ## **4. Séance 2 — @property**
