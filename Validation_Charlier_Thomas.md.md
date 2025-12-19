@@ -171,7 +171,14 @@ Mise en œuvre de plusieurs concepts avancés :
 ### Mon apport au projet  
 
 - **En pratique :**  
-Impliqué dès le début du projet, j’ai participé à la communication avec le client, à la réflexion sur les tâches à réaliser, à l’ébauche des classes, fonctions et de l’interface graphique, ainsi qu’à la relecture et correction du code pour assurer sa qualité et sa cohérence.
+1. Communication avec le client  
+2. Réflexion sur les fonctionnalités attendues et les méthodes pour y parvenir  
+3. Première ébauche des classes : place, parking, tarif et abonnement  
+4. Fonction de calcul du temps et des tarifs  
+5. Ébauche de l’interface graphique (avec l’aide de l’IA, sur la base d’un fichier d’interface en ligne de commande), puis modifications afin de la rendre plus adaptée aux interfaces graphiques qu’aux simples listes déroulantes proposant des places de parking  
+6. Participation à la relecture et à la correction du code afin d’assurer des retours cohérents pour l’usage du GUI et de l’interface en ligne de commande  
+7. Tests du programme afin d’identifier les erreurs potentielles  
+8. Dernière relecture et correction des erreurs repérées  
 - **Dans l’organisation :**  
 Participation à l’organisation des appels de groupe, à la répartition des tâches et à la coordination au sein de l’équipe, afin d’assurer une communication efficace et une progression cohérente du projet.
 ---
@@ -183,7 +190,7 @@ Participation à l’organisation des appels de groupe, à la répartition des t
 - **Format des messages de commit :**  
 Au début, mes messages de commit étaient peu clairs et je faisais de gros commits à la fin de mes sessions. Par la suite, j’ai adopté des commits plus réguliers avec des messages précis. Je ne maîtrisais pas encore l’usage de .gitignore, ce qui générait de nombreux commits inutiles ; j’ai ensuite résolu ce problème en ignorant tous les fichiers .json.
 - **Nombre de commits :**  
-67 commits réalisés avec 3 comptes différents, car au début du projet je ne maîtrisais pas encore l’usage de Git et n’étais pas sûr du compte utilisé.
+plus de 70 commits réalisés avec 3 comptes différents, car au début du projet je ne maîtrisais pas encore l’usage de Git et n’étais pas sûr du compte utilisé.
 - **Branches :**  
 Nous n’avons pas utilisé de branches par crainte de conflits importants, dont nous ne savions pas comment gérer la résolution.
 - **Autres éléments :**  
