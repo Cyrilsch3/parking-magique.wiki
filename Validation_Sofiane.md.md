@@ -218,7 +218,7 @@ https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-##CLASS PLACE##
+**CLASS PLACE**
 
 Ce test vérifie que l’identifiant d’une place est correctement généré : 
 
@@ -232,7 +232,7 @@ Ce test vérifie que seuls les types de places autorisés peuvent être utilisé
 
 https://github.com/Cyrilsch3/parking-magique/commit/e6fc60ce516317ba24ed93ed0d7a1dbb5633cd22
 
-##CLASS TARIF##
+**CLASS TARIF**
 
 Ce test vérifie que le stationnement est gratuit en dessous du temps gratuit défini :  
 
@@ -254,7 +254,7 @@ Ce test vérifie l’application du prix maximal :
 
 https://github.com/Cyrilsch3/parking-magique/commit/da8eb60e3bdb711f4ddd509cc817287dce3295da
 
-##CLASS ABONNEMENT##
+**CLASS ABONNEMENT**
 
 Ce test vérifie la création correcte d’un abonnement valide :  
 
