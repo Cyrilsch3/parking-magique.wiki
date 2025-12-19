@@ -120,14 +120,16 @@ Création d’une exception personnalisée, gestion et utilisation appropriées 
 Mise en œuvre de plusieurs concepts avancés :
 
 - **Expressions régulières :**
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/b82ee320735caf65b8c8757f5afcd5359c45727b)
+
 ```python
 pattern = r"^[A-Z]{1,3}[- ]?[0-9]{1,4}[- ]?[A-Z]{0,3}$"
 if not re.match(pattern, value):
     raise ValueError("Format de plaque européenne invalide")
 ```
-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/b82ee320735caf65b8c8757f5afcd5359c45727b)
 
 - **Fonctions lambda :**
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b)
 ```python
 backup_files.sort(
     key=lambda fn: datetime.strptime(
@@ -136,16 +138,17 @@ backup_files.sort(
     )
 )
 ```
-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b)
+
 
 - **Générateurs :**
+[Commit](https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b)
 ```python
 def iter_abonnements_valides(cls):
     for ab in cls.abonnements():
         if ab.date_fin() > date.today():
             yield ab
 ```
-[Commit](https://github.com/Cyrilsch3/parking-magique/commit/8899076b8b3eaa22cc2bee1c0a255bcea93cd85b)
+
 
 - **Décorateurs :**
 [Commit](https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142)
