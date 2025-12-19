@@ -11,7 +11,7 @@ Sofiane
 
 ### 1. Séance 1 — Cahier des charges
 
-Avec l'ensemble du groupe, j'ai été chargé de relire, compléter et corriger le cahier des charges final rédigé par Cyril [lien cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/Cahier%20des%20charge1.docx.pdf) (qui l'a lui même fait En parallèle du cahier des charges de Gaspard (voir wiki Cyril)).
+Avec l'ensemble du groupe, j'ai été chargé de relire, compléter et corriger le cahier des charges final rédigé par Cyril [ici](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/Cahier%20des%20charge1.docx.pdf) (qui l'a lui même fait En parallèle du cahier des charges de Gaspard (voir wiki Cyril)).
 
 J'ai également participé activement à la préparation / formulation des questions pour le client.
 
