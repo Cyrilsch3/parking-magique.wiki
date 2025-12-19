@@ -19,7 +19,7 @@ J'ai également participé activement à la préparation / formulation des quest
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
-### 2. Séance 1 — Diagramme UML ATTENTION
+### 2. Séance 1 — Diagramme UML
 -On s'est basé sur une première conception d’un diagramme UML fait par thomas mais il n'était rapidement plus mis à jour par rapport au code du projet.
 
 -On a donc en groupe refait un diagramme UML en lien avec le code du projet. Je me suis personnellement charger de la class parking pour ce diagramme UML :  
