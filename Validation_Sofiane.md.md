@@ -172,19 +172,13 @@ datetime.fromisoformat(a["date_debut"]).date() :
 ### 6. Séance 2 — Exception 
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-J'ai d'abord créé l'exception dans Les_classes.py
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9caaa5c46eeea77)
+J'ai d'abord créé l'exception dans Les_classes.py [commit](https://github.com/Cyrilsch3/parking-magique/commit/c5fa4fbb0a8aba3c037637c5f9caaa5c46eeea77)
 
 Puis nous avons refait proprement le système d'exception avec un fichier ERREUR.PY : 
 
-- Ajout de l'exception dans ERREUR.py 
+- Ajout de l'exception dans ERREUR.py [commit](https://github.com/Cyrilsch3/parking-magique/commit/2fb408aae3856d08bcef59f51222789a0bb71705)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/2fb408aae3856d08bcef59f51222789a0bb71705)
-
-- Remise en place exception proprement
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/08c6f0331796c2f472a26da9f845a944f14d0a07)
+- Remise en place exception proprement [commit](https://github.com/Cyrilsch3/parking-magique/commit/08c6f0331796c2f472a26da9f845a944f14d0a07)
 
 ### 7. Séance 2 — Avancé ATTENTION
 
@@ -226,53 +220,31 @@ Sorted => trie
 
 **CLASS PLACE**
 
-Ce test vérifie que l’identifiant d’une place est correctement généré : 
+Ce test vérifie que l’identifiant d’une place est correctement généré : [commit](https://github.com/Cyrilsch3/parking-magique/commit/270e4fbb05709776fde220fb5927461f30686d1e)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/270e4fbb05709776fde220fb5927461f30686d1e)
+Ce test vérifie qu’une place déjà occupée ne peut pas être occupée une seconde fois : [commit](https://github.com/Cyrilsch3/parking-magique/commit/370540422193fe086a23c15540646d2a599135e5)
 
-Ce test vérifie qu’une place déjà occupée ne peut pas être occupée une seconde fois : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/370540422193fe086a23c15540646d2a599135e5)
-
-Ce test vérifie que seuls les types de places autorisés peuvent être utilisés : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/e6fc60ce516317ba24ed93ed0d7a1dbb5633cd22)
+Ce test vérifie que seuls les types de places autorisés peuvent être utilisés : [commit](https://github.com/Cyrilsch3/parking-magique/commit/e6fc60ce516317ba24ed93ed0d7a1dbb5633cd22)
 
 **CLASS TARIF**
 
-Ce test vérifie que le stationnement est gratuit en dessous du temps gratuit défini :  
+Ce test vérifie que le stationnement est gratuit en dessous du temps gratuit défini : [commit](https://github.com/Cyrilsch3/parking-magique/commit/26de80e57ea64424f09ab9afb32ecea1468b7d57)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/26de80e57ea64424f09ab9afb32ecea1468b7d57)
+Ce test vérifie le calcul du prix pour une durée d’une heure : [commit](https://github.com/Cyrilsch3/parking-magique/commit/01b448b146dd348b9648a54015fc5866caad2ffc)
 
-Ce test vérifie le calcul du prix pour une durée d’une heure : 
+Ce test vérifie le calcul du prix pour deux heures de stationnement : [commit](https://github.com/Cyrilsch3/parking-magique/commit/38d8e43c9b2c678e17ae15893edd45dcd2706984)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/01b448b146dd348b9648a54015fc5866caad2ffc)
+Ce test vérifie que le prix augmente lorsque la durée dépasse deux heures : [commit](https://github.com/Cyrilsch3/parking-magique/commit/c6cb197daf753d6f56a7d90060dec7089ada5aff)
 
-Ce test vérifie le calcul du prix pour deux heures de stationnement : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/38d8e43c9b2c678e17ae15893edd45dcd2706984)
-
-Ce test vérifie que le prix augmente lorsque la durée dépasse deux heures : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/c6cb197daf753d6f56a7d90060dec7089ada5aff)
-
-Ce test vérifie l’application du prix maximal : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/da8eb60e3bdb711f4ddd509cc817287dce3295da)
+Ce test vérifie l’application du prix maximal : [commit](https://github.com/Cyrilsch3/parking-magique/commit/da8eb60e3bdb711f4ddd509cc817287dce3295da)
 
 **CLASS ABONNEMENT**
 
-Ce test vérifie la création correcte d’un abonnement valide :  
+Ce test vérifie la création correcte d’un abonnement valide : [commit](https://github.com/Cyrilsch3/parking-magique/commit/5ba976547d5aec8a42619e276414407fdb869ce4)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/5ba976547d5aec8a42619e276414407fdb869ce4)
+Ce test vérifie le calcul de la date de fin d’un abonnement : [commit](https://github.com/Cyrilsch3/parking-magique/commit/78f5ff79c7f58f27d93724383daedb6372016942)
 
-Ce test vérifie le calcul de la date de fin d’un abonnement : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/78f5ff79c7f58f27d93724383daedb6372016942)
-
-Ce test vérifie qu’une durée d’abonnement négative est interdite : 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/3945049e31e230119bbb46253e5b32af4b8d02da)
+Ce test vérifie qu’une durée d’abonnement négative est interdite : [commit](https://github.com/Cyrilsch3/parking-magique/commit/3945049e31e230119bbb46253e5b32af4b8d02da)
 
 ---
 
@@ -313,25 +285,17 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 ### GUI (Avec utilisation de l'ia): 
 
-- correction du gui fait initialement par thomas
+- correction du gui fait initialement par thomas => [commit](https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e)
-
-- ajout de fonctionnalité : triage des places par étage, rendre le gui scrollable pour pouvoir accéder à tout les étages, MAJ automatique des données lors d'action spécifique
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3)
+- ajout de fonctionnalité : triage des places par étage, rendre le gui scrollable pour pouvoir accéder à tout les étages, MAJ automatique des données lors d'action spécifique => [commit](https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3)
 
 ### Test unitaire : 
 
 Réorganisation des tests unitaires pour qu'il est la même structure que le projet : 
 
-- création du fichier 
+- création du fichier => [commit](https://github.com/Cyrilsch3/parking-magique/commit/271e6fc88d913c31058404a362010d21cb3ff760)
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/271e6fc88d913c31058404a362010d21cb3ff760)
-
-- Déplacement des testes unitaires de Thomas et Cyril dans le dossiers Test unitaire commun
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/0ba8b4e1dbab04bbb9124ae396fde91bf001818a)
+- Déplacement des testes unitaires de Thomas et Cyril dans le dossiers Test unitaire commun => [commit](https://github.com/Cyrilsch3/parking-magique/commit/0ba8b4e1dbab04bbb9124ae396fde91bf001818a)
 
 - Ajout de 11 tests unitaires (voir 8. Séance 3)
 
