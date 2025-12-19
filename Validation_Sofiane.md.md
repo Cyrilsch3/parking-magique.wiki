@@ -285,19 +285,17 @@ https://github.com/Cyrilsch3/parking-magique/commit/3945049e31e230119bbb46253e5b
 
 **En pratique :**
 
--échanges réguliers avec le client afin de clarifier les besoins
+- échanges réguliers avec le client afin de clarifier les besoins
 
--sécurisation des classes principales: abonnement, place et parking
+- sécurisation des classes principales: abonnement, place et parking
 
--ajout et implémentation de l’arrivée d’un véhicule via l’interface en ligne de commande
+- ajout et implémentation de l’arrivée d’un véhicule via l’interface en ligne de commande
 
--correction et ajout de fonctionnalité dans l’interface graphique
+- correction et ajout de fonctionnalité dans l’interface graphique
 
--réalisation de tests afin de détecter d’éventuels dysfonctionnements
+- réorganisation et ajout pour les tests unitaires en accord avec l’architecture du code
 
--réorganisation et ajout pour les tests unitaires en accord avec l’architecture du code
-
--relecture finale pour détecter des erreurs potentiel
+- relecture finale pour détecter des erreurs potentiel + correction / optimisation dans le code
 
 **Dans l’organisation :**
 
