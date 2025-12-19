@@ -283,8 +283,24 @@ https://github.com/Cyrilsch3/parking-magique/commit/3945049e31e230119bbb46253e5b
 
 À RÉÉCRIRE 
 
--
- 
+**En pratique :**
+
+-échanges réguliers avec le client afin de clarifier les besoins
+
+-sécurisation des classes principales: abonnement, place et parking
+
+-ajout et implémentation de l’arrivée d’un véhicule via l’interface en ligne de commande
+
+-correction et ajout de fonctionnalité dans l’interface graphique
+
+-réalisation de tests afin de détecter d’éventuels dysfonctionnements
+
+-réorganisation et ajout pour les tests unitaires en accord avec l’architecture du code
+
+-relecture finale pour détecter des erreurs potentiel
+
+**Dans l’organisation :**
+
 - J’ai pris part aux réunions de groupe visant à organiser le travail et à répartir les tâches entre les membres. J’ai également contribué à la coordination de l’équipe et à la réflexion globale du projet pour avoir une progression cohérente et efficace.
 
 ### 10. Séance 3 — Git ATTENTION
