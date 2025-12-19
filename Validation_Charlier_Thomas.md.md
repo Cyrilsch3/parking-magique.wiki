@@ -216,7 +216,7 @@ Plus de 70 commits réalisés avec trois comptes différents, car au début du p
 Nous n’avons pas utilisé de branches par crainte de conflits importants, dont nous ne savions pas encore gérer la résolution.
 
 - **Autres éléments :**  
-Participation active à la gestion collaborative du dépôt.
+Rédaction du README
 
 ---
 
@@ -231,4 +231,4 @@ Participation active à la gestion collaborative du dépôt.
 
 ---
 
-*Dernière mise à jour : [12/12/2025]*
+*Dernière mise à jour : [19/12/2025]*
