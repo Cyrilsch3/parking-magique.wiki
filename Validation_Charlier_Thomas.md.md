@@ -103,8 +103,7 @@ Lignes :
 ## **6. Séance 2 — Exception**
 
 Création d’une exception personnalisée, gestion et utilisation appropriée dans le code.  
-- [Commit](https://github.com/Cyrilsch3/parking-magique/commit/52988961b1bb2ea5898983a14ef6849302625142#diff-ee681d19ffd1d0809cc634966aec395503dd6294bf083476bb3d083d7f344100R24-R183)  
-- Lignes : 133, 143, 153, 163, 173, 183, 193, 290
+- [Commit](https://github.com/Cyrilsch3/parking-magique/commit/c1dbd1b166ca567bdf92c2425868f00c0bfd2807)  
 
 ## **7. Séance 2 — Avancé**
 
