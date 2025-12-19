@@ -303,9 +303,9 @@ https://github.com/Cyrilsch3/parking-magique/commit/3945049e31e230119bbb46253e5b
 
 ### 10. Séance 3 — Git ATTENTION
 
-Nom des commit en fonction du rôle de celui-ci + explication sur se qu'il fait (pas tout le temps respecté)
+Nom des commit en fonction du rôle de celui-ci et explication sur se qu'il fait (pas toujours respecté, surtout au début)
 
-Nombre de commit moins élevé mais contenu volumineux, j'avais comme mauvaise habitude surtout au début du projet de vouloir faire des commit uniquement lorsque j'ai entièrement fini ma tache voir plusieurs tache volumineux, ce qui fait que j'avais parfois beaucoup de conflit. j'ai au fur et à mesure compris que des commit plus court (dans le temps et dans le volume) était plus judicieux.
+Nombre de commit (32) moins élevé mais contenu volumineux, j'avais comme mauvaise habitude surtout au début du projet de vouloir faire des commit uniquement lorsque j'ai entièrement fini ma tache voir plusieurs tache volumineux, ce qui fait que j'avais parfois beaucoup de conflit. j'ai au fur et à mesure compris que des commit plus court (dans le temps et dans le volume) était plus judicieux.
 
 Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci pour ne pas générer d'erreur.
 
@@ -313,27 +313,30 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 ## Bonus
 
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
-- *Description sous forme de User Story*
+### GUI (Avec utilisation de l'ia): 
 
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
+- correction du gui fait initialement par thomas
+
+https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e
+
+- ajout de fonctionnalité : triage des places par étage, rendre le gui scrollable pour pouvoir accéder à tout les étages, MAJ automatique des données lors d'action spécifique
+
+https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3
+
+### Test unitaire : 
+
+Réorganisation des tests unitaires pour qu'il est la même structure que le projet : 
+
+- création du fichier 
+
+https://github.com/Cyrilsch3/parking-magique/commit/271e6fc88d913c31058404a362010d21cb3ff760
+
+- Déplacement des testes unitaires de Thomas et Cyril dans le dossiers Test unitaire commun
+
+https://github.com/Cyrilsch3/parking-magique/commit/0ba8b4e1dbab04bbb9124ae396fde91bf001818a
+
+- Ajout de 11 tests unitaires (voir 8. Séance 3)
 
 ---
 
-*Dernière mise à jour : [12-12-25]
+*Dernière mise à jour : [19-12-25]
