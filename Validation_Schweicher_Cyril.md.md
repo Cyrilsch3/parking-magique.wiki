@@ -138,11 +138,16 @@ Utilisation de méthode (classmethod) :
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*Création de test unitaire pour les fonctions prolonger_abonnement et  modifier_abonnement
+*Création de test unitaire pour les fonctions prolonger_abonnement et  modifier_abonnement. Au départ, ces derniers ressemblaient à ça : *[commit](https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d)*
 
-*[commit](https://github.com/Cyrilsch3/parking-magique/commit/e06d220967914e0efe365efc833659fa182fbf5d
-)*
+Puis après en avoir parlé en classe avec le professeur, j'ai modifié mes pré/post et rajouter la simulation d'input dans le test grâce au module patch de Unitest.
 
+<img width="593" height="217" alt="image" src="https://github.com/user-attachments/assets/0f231c66-ac51-438f-a4e3-27cacb609c90" />
+<img width="839" height="199" alt="image" src="https://github.com/user-attachments/assets/217cd183-ddf9-4bc0-826a-b26f9307a888" />
+<img width="674" height="235" alt="image" src="https://github.com/user-attachments/assets/0b02e4cc-b443-4fe7-936f-cc561dd2141d" />
+<img width="773" height="179" alt="image" src="https://github.com/user-attachments/assets/3c320b0f-cf19-494c-a4d3-9cddff8f08ca" />
+
+[Voici le commit des test unitaires précédent](https://github.com/Cyrilsch3/parking-magique/commit/c3fe4b2d7aa5c446ec2806013eafa26601e3ee9f)
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
