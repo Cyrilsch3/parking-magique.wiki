@@ -80,6 +80,7 @@ Je n'ai pas utilisé de getter car ils me paraissait inutile pour cette class vu
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
 )
 
+Les setters se trouvent dans le lien précédent au lignes : 112, 122, 130, 128, 145 et 153
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
