@@ -85,13 +85,15 @@ Les setters se trouvent dans le lien précédent au lignes : 112, 122, 130, 128,
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 
-*Manipulation d'objet pour un affichage claire et structuré des places libres disponibles.
+*Manipulation de la liste de place libre pour créer un affichage en console de place par étage et par zone.*
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
+[Ligne 192 à 201](https://github.com/Cyrilsch3/parking-magique/commit/b2abb98c0e47318443d485c9d8825772cdb65296
 )
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
-)
+Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes 193 à 211](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674)
+
+*Création d'une liste de place réservé par des abonnés existant et dont la date de validité est toujours bonne, pour ensuite les déduire à la liste de toutes les places pour n'obtenir que les places non occupées et valide dans la fonction places_libre : [lignes 64 - 75](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674)*
+
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
