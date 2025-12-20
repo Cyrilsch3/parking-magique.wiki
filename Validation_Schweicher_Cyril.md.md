@@ -97,13 +97,11 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans le GUI et la console.
+*J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans la console.
 
-[Création de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/edb3f6ac9a22b5092b9b4a2f9780e71896969233
-)
+[Création de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/d73c6b9f1782c1963ac77556a87d8870b145176c)
 
-[Utilisation de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/8c03efd1779407ea31be42ac6a77007ea8586ea9
-)
+[Utilisation de l'exception (console)](https://github.com/Cyrilsch3/parking-magique/commit/aafeab94ccf105d175c518489ec2c5c5e10292a2)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
