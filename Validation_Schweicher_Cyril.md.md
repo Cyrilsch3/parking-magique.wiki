@@ -37,19 +37,36 @@ Nous sommes arrivés au résultat suivant :
 ### 3. Séance 1 — Base OO
 *Principes orienté objet : définir, instancier et utiliser.*
   
-*Utilisation régulière tout au long du projet
+*J'ai été chargé de définir la classe tarif dans notre fichier de class (les_classes.py). Cette class à par la suite été modifiée et améliorer par les autres membres du groupe pour subvenir au fonctionnalité du programme.*
 
-[Création de l'interface en ligne de commande](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca
-)
+[Commit de la class tarif](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6)
 
-[Création de la fonction créer abonnement](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
-)
+Les instances de la class on été définie comme sur l'image ci-dessous : 
+
+<img width="240" height="136" alt="image" src="https://github.com/user-attachments/assets/3a61ffe8-774f-4793-af53-cdb86c603da0" />
+
+
+
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *J'ai été responsable de l'amélioration et la conception de la classe tarif. 
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
 )
+
+Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
+
+<img width="341" height="77" alt="image" src="https://github.com/user-attachments/assets/a93fe3fd-6127-4762-8827-f106b2a821a7" />
+
+Retrouver_id qui retrouve l'id d'un abonné sur base de sa plaque (ligne 58)
+
+<img width="496" height="119" alt="image" src="https://github.com/user-attachments/assets/2268c46e-a480-4b69-aeb7-41d2a0d33050" />
+
+Ou encore allonger_abonnement qui cherche un abonné sur base de son id pour lui ajouter le nombre de mois souhaité à la durée de son abonnement, en renvoyant un message de validation ou un message d'erreur si il y'en a une. (ligne 63)
+
+<img width="696" height="340" alt="image" src="https://github.com/user-attachments/assets/63b50521-024c-4a93-b773-cfca1a805775" />
+
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
