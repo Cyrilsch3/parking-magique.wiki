@@ -45,15 +45,6 @@ Les instances de la class on été définie comme sur l'image ci-dessous :
 
 <img width="240" height="136" alt="image" src="https://github.com/user-attachments/assets/3a61ffe8-774f-4793-af53-cdb86c603da0" />
 
-
-
-### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*J'ai été responsable de l'amélioration et la conception de la classe tarif. 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
-)
-
 Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
 
 <img width="341" height="77" alt="image" src="https://github.com/user-attachments/assets/a93fe3fd-6127-4762-8827-f106b2a821a7" />
@@ -67,6 +58,26 @@ Ou encore allonger_abonnement qui cherche un abonné sur base de son id pour lui
 <img width="696" height="340" alt="image" src="https://github.com/user-attachments/assets/63b50521-024c-4a93-b773-cfca1a805775" />
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
+
+J'ai ensuite utiliser ces méthodes et ces instances dans le fichier console et dans le GUI. Dans l'exemple ci-dessous, j'appel la méthode prolonger_abonnement dans la console dans le menu abonnement :
+
+<img width="610" height="118" alt="image" src="https://github.com/user-attachments/assets/4e7da668-fa2d-4b3b-aee1-25eac566ccce" />
+
+[ligne 203 - 208](https://github.com/Cyrilsch3/parking-magique/commit/8bcd47c9b3cb5310b62da1d009b937ec61e98ec4)
+
+
+### 4. Séance 2 — @property
+*@property : utilisation des getters et setters.*  
+*Toujours pour la class tarif, j'ai utilisé plusieurs setter. Cela à permit d'éviter des encodages incorrecte comme des tarifs négatifs par exemple : 
+
+<img width="287" height="72" alt="image" src="https://github.com/user-attachments/assets/333ea690-8c48-41f0-9ab5-b3d916da4b9e" />
+
+La valeur entrée passait dans la méthode _vérif qui s'assurait que la valeur entrée était bien un nombre positif. 
+
+
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
+)
+
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
