@@ -74,6 +74,8 @@ J'ai ensuite utiliser ces méthodes et ces instances dans le fichier console et 
 
 La valeur entrée passait dans la méthode _vérif qui s'assurait que la valeur entrée était bien un nombre positif. 
 
+Je n'ai pas utilisé de getter car ils me paraissait inutile pour cette class vu que aucune méthode ne modifiait directement la valeur et si cela était, fait, c'était vérifier par les setters.
+
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
 )
