@@ -113,23 +113,25 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 
 *Utilisation de fonction lambda pour le tri des places par étages et par id
 
+<img width="314" height="25" alt="image" src="https://github.com/user-attachments/assets/a808b760-1ecc-4bc5-964f-f96885b4654f" />
+
+
 [ligne 193](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
 )
 
-Filtre et générateur
+Générateur qui parcours la liste des abonnés et trouve le premier abonnement correspondant à la plaque données (grâce à next):
+
+<img width="474" height="20" alt="image" src="https://github.com/user-attachments/assets/b3571ec3-4e3e-45e4-98c0-a8b888a2f0b0" />
+
 
 [ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
 )
 
-Filtre 
+Utilisation de méthode (classmethod) : 
 
-[ligne 66 à 75](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
-)
+<img width="351" height="75" alt="image" src="https://github.com/user-attachments/assets/9129ae9c-1c2e-400d-8e9d-c433a541b0c3" />
 
-Décorateur
-
-[ligne 112, 122, 138 et 153](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6
-)
+[ligne 53, 57 et 63](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
 
 ## Valider le code produit
 
