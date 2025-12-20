@@ -164,9 +164,10 @@ Puis après en avoir parlé en classe avec le professeur, j'ai modifié mes pré
 
 - *Création du diagramme UML en groupe dont ma partie à été celle de la classe abonnement*
 
-- *Création de la classe tarif, définition des différentes méthodes qui la compose*
+- *Création de la classe tarif, définition des instances et des différentes méthodes qui la compose*
 
 - *Pour le GUI, il à d'abord été généré par l'usage de l'IA (chatgpt) puis j'ai été chargé d'améliorer la partie abonnement dans ce dernier.*
+
 
 
 ### 10. Séance 3 — Git
@@ -178,15 +179,11 @@ Nom des commit en fonction du rôle de celui-ci, accompagné par un message expl
 
 - *nombre de commits*  
 
-Commit réguliers tout au long du projet. 
+Commit réguliers tout au long du projet. nombres : 36
 
 - *utilisation de branches* 
 
 Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci pour ne pas générer d'erreur. 
-
-- *autres éléments pertinents*
-
----
 
 ## Bonus
 
