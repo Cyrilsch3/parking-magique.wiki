@@ -120,6 +120,73 @@ class Abonne:
     def place_reservee(self, nouvelle_place):
         self.__place_reservee = nouvelle_place
 ```
+Je crée aussi une méthode  :
+
+
+```python 
+@classmethod
+def load_from_db(cls):
+    from create_DB import charger_places, charger_abonnements
+
+    cls._places = charger_places()
+    cls._abonnements = charger_abonnements()
+```
+
+qui utilise ces deux fonctions : 
+
+```python
+def charger_places():
+    conn = sqlite3.connect(fichier_db)
+    cur = conn.cursor()
+
+    cur.execute("""
+        SELECT id_place, etage, zone, numero, id_type_place
+        FROM tb_places
+    """)
+
+    places = []
+    for id_place, etage, zone, numero, type_place in cur.fetchall():
+        p = Place(
+            etage=etage,
+            zone=zone,
+            numero=numero,
+            type_place=type_place,
+            plaque=None
+        )
+        places.append(p)
+
+    conn.close()
+    return places
+
+def charger_abonnements():
+    conn = sqlite3.connect(fichier_db)
+    cur = conn.cursor()
+
+    cur.execute("""
+        SELECT id_abbo, nom, prenom, plaque_imma, duree, date_debut, place_res
+        FROM tb_abonne
+    """)
+
+    abos = []
+    for id_, nom, prenom, plaque, duree, date_debut, place in cur.fetchall():
+        a = Abonnement(
+            nom=nom,
+            prenom=prenom,
+            plaque=plaque,
+            duree=duree,
+            date_debut=date.fromisoformat(date_debut),
+            place_attribuee=place
+        )
+        a._id = id_ 
+        abos.append(a)
+
+    conn.close()
+    return abos
+```
+
+implémenté lors du commit : [commit](https://github.com/Cyrilsch3/parking-magique/commit/0395c5677917024d70616139addde68966e15606) ligne 145
+mais qui est restée non pertinente a cause du manque de temps et manque de clarté dans le code. elle ce situe de base dans la classe Parking et fonctionne correctement en apportant des modification au code seul problème la db est vide
+
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
