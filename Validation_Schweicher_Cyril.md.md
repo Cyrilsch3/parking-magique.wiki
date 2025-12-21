@@ -171,7 +171,7 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 - *générateurs (hors property)*  
 - *décorateurs*  
 
-*Utilisation de fonction lambda pour le tri des places par étages et par id
+Utilisation de fonction lambda pour le tri des places par étages et par id
 
 ```python
 places = sorted(places, key=lambda p: p.id)
@@ -189,7 +189,7 @@ abo = next((a for a in Parking.abonnements if a[2] == plaque), None)
 [ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
 )
 
-Filter : 
+Filtre : 
 
 Utilisation d'un filtre qui ne garde que les places réservées par des abonnement dont la date de validité n'est pas dépassée
 
@@ -207,6 +207,7 @@ def places_abonnes(cls):
     )
     return [t for t in result if t[0] is not None]
 ```
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/16746632ef38cc16802025b08ecd6fb169570203)
 
 Utilisation de méthode (classmethod) :
  
