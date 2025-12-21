@@ -174,6 +174,10 @@ Puis après en avoir parlé en classe avec le professeur, j'ai modifié mes pré
 
 - *Pour le GUI, il à d'abord été généré par l'usage de l'IA (chatgpt) puis j'ai été chargé d'améliorer la partie abonnement dans ce dernier.*
 
+- *Participation à la relecture et à la correction du code afin d’assurer des retours cohérents pour l’usage du GUI et de l’interface en ligne de commande*
+
+- *test du programme pour identifier d'éventuelle erreurs*
+
 Au niveau de l'organisation : 
 
 - *Nous avons fait régulièrement des appels de groupes ou nous travaillons en même temps ou d'autre ou on s'attribue des taches à accomplir avant une échéance. Ces appels se faisaient sur discord ou nous avons créer un groupe spécialement pour le projet.
@@ -189,9 +193,9 @@ Au niveau de l'organisation :
 
 Nom des commit en fonction du rôle de celui-ci, accompagné par un message expliquant brièvement les ajouts/modifications réalisé.
 
-- *nombre de commits*  
+- *nombre de commit*  
 
-Commit réguliers tout au long du projet. nombres : 36
+Commit réguliers tout au long du projet. Nombres : 36
 
 - *utilisation de branches* 
 
