@@ -284,7 +284,7 @@ Nom des commit en fonction du rôle de celui-ci, accompagné par un message expl
 
 - *nombre de commit*  
 
-Commit réguliers tout au long du projet. Nombres : 36
+Commit réguliers tout au long du projet. Nombres : 37
 
 - *utilisation de branches* 
 
@@ -300,4 +300,4 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 -*Ajout d'une date de début pour la création d'un abonnement + affichage des prix en conséquence : [commit](https://github.com/Cyrilsch3/parking-magique/commit/a387ffcdb086adad403218f36e4a438ecf344e60)*
 
-*Dernière mise à jour : [20-12-25]*
+*Dernière mise à jour : [21-12-25]*
