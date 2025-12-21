@@ -185,7 +185,7 @@ def charger_abonnements():
 ```
 
 implémenté lors du commit : [commit](https://github.com/Cyrilsch3/parking-magique/commit/0395c5677917024d70616139addde68966e15606) ligne 145
-mais qui est restée non pertinente a cause du manque de temps et manque de clarté dans le code. elle ce situe de base dans la classe Parking et fonctionne correctement en apportant des modification au code seul problème la db est vide
+mais qui est restée non pertinente a cause du manque de temps et manque de clarté dans le code. elle ce situe de base dans la classe Parking et fonctionne correctement en apportant des modification au code seul problème la db est vide, cela vient du faite ue si je veux la remplir je dois hardcoder le code dans la base de donnée, ou utiliser les fichier JSON qui manque cruellement d'information et qui rendent la tache longe  et pénible... 
 
 
 ### 5. Séance 2 — Containers
