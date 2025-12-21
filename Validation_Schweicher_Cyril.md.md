@@ -216,4 +216,8 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 ---
 
+-*Première version de la console (non implémentée au début par les classes). Juste la logique de [celle-ci](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca).*
+-*Gestion de tout le processus pour la gestion d'un abonnement (modification/prolongation/[création](https://github.com/Cyrilsch3/parking-magique/commit/84048ae574cfa0b5bccceb67dcb690c9118bd1b1))*
+[Prolongation abonnement + suite de création d'abonnement](https://github.com/Cyrilsch3/parking-magique/commit/8bcd47c9b3cb5310b62da1d009b937ec61e98ec4)
+
 *Dernière mise à jour : [20-12-25]*
