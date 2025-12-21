@@ -54,10 +54,27 @@ J'ai aussi crée le user sotry et l'épic *[User story / epic ](./User_Epic.md)*
 [MVP.py](https://github.com/Cyrilsch3/parking-magique/blob/main/MVP.py)
 j'ai crée ce fichier et travaille dessus de façon individuel afin de crée un code lisible pour vous uniquement dans un fichier que j'ai coder seul, toutes le code que vous voyez ici, sera implémentée dans le MVP principale. j'ai aussi pu faires des commit dans le MVP principale afin d'optimmiseret de rajouter du code. 
 
-ici j'optimise du code de base :
+ici j'optimise du code de base ici tout le code est pertinant donc ça vaux le coup de lire tout le commit sinon je fais de ini de bas aussi plus bas  :
 
 * [commit](https://github.com/Cyrilsch3/parking-magique/commit/02e5e6c76ae4490010b02700cdb7b9f25b4a932e)
 * [commit](https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b)
+
+```python
+class Abonne:
+    """
+    Initialise un abonné qui créera et ajoutera un abonné à une liste d'abonnés
+    """
+    def __init__(self, nom, prenom, plaque_voiture, duree, date_debut=None, place_reservee=None):
+        self.__nom = nom
+        self.__prenom = prenom
+        self.plaque_voiture = plaque_voiture
+        self.__duree = duree
+        self.__date_debut = date_debut or datetime.today()
+        self.__place_reservee = place_reservee
+```
+
+* dans : [commit](https://github.com/Cyrilsch3/parking-magique/commit/cca2e82003036419d99354b5ef16773882ab0f00)
+* dans : [commit](https://github.com/Cyrilsch3/parking-magique/commit/ab93085f144c1b7ace4ed3faf101a444fa4bc717)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
