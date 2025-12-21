@@ -168,6 +168,12 @@ Puis après en avoir parlé en classe avec le professeur, j'ai modifié mes pré
 
 - *Pour le GUI, il à d'abord été généré par l'usage de l'IA (chatgpt) puis j'ai été chargé d'améliorer la partie abonnement dans ce dernier.*
 
+Au niveau de l'organisation : 
+
+- *Nous avons fait régulièrement des appels de groupes ou nous travaillons en même temps ou d'autre ou on s'attribue des taches à accomplir avant une échéance. Ces appels se faisaient sur discord ou nous avons créer un groupe spécialement pour le projet.
+
+- Mon apport personnel au niveau de l'organisation à été que j'ai proposé certain appel, ainsi que définit certains points à attribuer aux autres membres du groupe. J'ai aussi proposé mon aide quand un membre avait du mal avec un certain point et je l'ai aider à le réaliser.*
+
 
 
 ### 10. Séance 3 — Git
