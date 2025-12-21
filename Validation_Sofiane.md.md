@@ -34,7 +34,7 @@ J'ai également participé activement à la préparation / formulation des quest
 
 J'ai modifié et sécuriser la class abonnement (définition de plusieurs méthode de sécurisation de class) : [lien](https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467)
 
-Dans ce code je définit une propriété de la classe Parking permettant de contrôler l’accès à la liste des places : [Lien](https://github.com/Cyrilsch3/parking-magique/commit/e76bcc7e92341268012216bcca7a2901e33e7685)
+Dans ce code je défini une propriété de la classe Parking permettant de contrôler l’accès à la liste des places : [Lien](https://github.com/Cyrilsch3/parking-magique/commit/e76bcc7e92341268012216bcca7a2901e33e7685)
 
 Et dans ce commit, j'utilise l'instance d'abonnement pour afficher tout les abonnés enregistrés dans le système : 
 
@@ -202,13 +202,19 @@ Puis nous avons refait proprement le système d'exception avec un fichier ERREUR
 
 - Remise en place exception proprement [commit](https://github.com/Cyrilsch3/parking-magique/commit/08c6f0331796c2f472a26da9f845a944f14d0a07)
 
-### 7. Séance 2 — Avancé ATTENTION
+### 7. Séance 2 — Avancé
 
 - *filtres et maps*  
 
-[ligne 170](https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3)
+La méthode places_libres parcourt tous les abonnements pour ne garder que les abonnements valides, transforme leurs places en majuscules, puis retourne les places du parking qui sont libres et non réservées : [Commit](https://github.com/Cyrilsch3/parking-magique/commit/ab67a5386cab28e11c56a5183839e850b1cd24a8)
 
 - *fonctions lambda*
+
+La fonction lambda sert à trier toutes les places libres du parking par leur identifiant (id) pour les afficher dans l’ordre.
+
+```python
+places_libres = sorted(Parking.places_libres(), key=lambda p: p.id)
+```
 
 [ligne 228](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
 
@@ -216,15 +222,14 @@ Puis nous avons refait proprement le système d'exception avec un fichier ERREUR
 
 (Correction) Le générateur fait défiler toutes les places du parking une par une pour trouver la première dont l’id correspond à place_id
 
-[ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
-
-- *décorateurs*
-
 ```python
-
+place_id = place_id.strip().upper()
+place = next((p for p in Parking.places() if p.id == place_id), None)
 ```
 
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/8162c7b2158ce27f4bdb9a330d0c13d324aab451)
+[ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
+
+
 
 ---
 
