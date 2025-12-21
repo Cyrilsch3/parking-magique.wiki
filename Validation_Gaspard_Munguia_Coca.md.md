@@ -286,6 +286,7 @@ def securiser_table(fonction):
 * [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
 ici les deux spécification pertinent ce trouvent dans : la fonction réserver qui ce trouve dans la casse Place; celle-ci renvoie true/false sur base du résultat :
 
+
 ```python 
     def occuper(self, voiture):
         """
@@ -306,6 +307,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
             return False
 ``` 
 
+Ici le commit de test unitaires lié au MVP 
 
 * [commit](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
 
