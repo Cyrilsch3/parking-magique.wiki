@@ -243,7 +243,7 @@ print("\nAnnulation de la saisie.")
             message = " | ".join(map(str, row))
             print(f"Données : {message}")
 ```
-Ajouter lors du commit :  * [commit](https://github.com/Cyrilsch3/parking-magique/commit/473fc059afe3f2b8a2970ae04c93b9b4b414b7de)
+Ajouter lors du commit :  * [commit](https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706)
 j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transformer en liste
 
 - *fonctions lambda*  
@@ -280,6 +280,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
             print(f"L'étage {self.etage}, place {self.numero} est déjà occupée.")
             return False
 ``` 
+
 
 * [commit](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
 
