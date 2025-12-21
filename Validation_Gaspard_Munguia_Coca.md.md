@@ -317,9 +317,9 @@ Ici le commit de test unitaires lié au MVP
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+*Expliquer votre apport dans le projet : Dans le Project j'ai servi a rallier les troupes, a nous organiser et a essayer de trouver de la structure dans le git le code et en générale, en demandant de l'indentation en créant de l'optimisation en réglé générale et en préparent la base de donnée*  
+- *en pratique : j'ai optimisée le code et rendu moins lourd et plus pratique a lire, j'ai fait des test de mon côté que mon groupe a mit en pratique t mit tout le cadre pour essayer que le Project ce déroule bien.*  
+- *dans l’organisation dans l'organisation j'ai lancer les membres du groupe et j'ai prévu l'avancement et dicter les deadlines. *
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
@@ -364,4 +364,4 @@ Une base de donnée a été crée voici le lien des différent commits que j'ai 
 
 ---
 
-*Dernière mise à jour : [15/12/2025]*
+*Dernière mise à jour : [20/12/2025]*
