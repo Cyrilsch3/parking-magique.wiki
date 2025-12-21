@@ -43,7 +43,7 @@ Nous sommes arrivés au résultat suivant :
 
 Les instances de la class on été définie comme sur l'image ci-dessous : 
 
-<img width="240" height="136" alt="image" src="https://github.com/user-attachments/assets/3a61ffe8-774f-4793-af53-cdb86c603da0" />
+<img width="221" height="173" alt="image" src="https://github.com/user-attachments/assets/99c1738d-6d82-46ac-a96f-5feb6a798b4f" />
 
 Plus tard, j'ai instancier la classe abonnement via ma fonction créer abonnement.
 
