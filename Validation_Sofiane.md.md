@@ -30,26 +30,31 @@ J'ai également participé activement à la préparation / formulation des quest
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Base OO EXPLICATION 
-*Principes orienté-objet : définir, instancier et utiliser.*  
+### 3. Séance 1 — Base OO 
 
-- instancier et utiliser : [ligne 304](https://github.com/Cyrilsch3/parking-magique/commit/1e1cdbccdcbe025ce9fbc3805b99a2cf8be92099#diff-1857ddb43608d9025ba0fe7743856f8ea3fbe713a0fad04493535a73dd80e057)
+J'ai modifié et sécuriser la class abonnement (définition de plusieurs méthode de sécurisation de class) : [lien](https://github.com/Cyrilsch3/parking-magique/commit/e11f75428b8d01e522a884c54637c45a7de88467)
+
+Dans ce code je définit une propriété de la classe Parking permettant de contrôler l’accès à la liste des places : [Lien](https://github.com/Cyrilsch3/parking-magique/commit/e76bcc7e92341268012216bcca7a2901e33e7685)
+
+Et dans ce commit, j'utilise l'instance d'abonnement pour afficher tout les abonnés enregistrés dans le système : 
 
 ```python
-                print("--- Liste de tous les abonnements ---")
-                print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format("ID", "Nom", "Prénom", "Plaque", "Place", "Fin"))
-                print("-" * 80)
-                for abo in Parking.abonnements():
-                    print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format(
-                        abo.id,
-                        abo.nom,
-                        abo.prenom,
-                        abo.plaque,
-                        abo.place if abo.place else "-",
-                        abo.date_fin().strftime("%Y-%m-%d")
-                    ))
-                print("-" * 80)
+print("--- Liste de tous les abonnements ---")
+print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format("ID", "Nom", "Prénom", "Plaque", "Place", "Fin"))
+print("-" * 80)
+for abo in Parking.abonnements():
+    print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format(
+        abo.id,
+        abo.nom,
+        abo.prenom,
+        abo.plaque,
+        abo.place if abo.place else "-",
+        abo.date_fin().strftime("%Y-%m-%d")
+    ))
+print("-" * 80)
 ```
+
+[ligne 304](https://github.com/Cyrilsch3/parking-magique/commit/1e1cdbccdcbe025ce9fbc3805b99a2cf8be92099#diff-1857ddb43608d9025ba0fe7743856f8ea3fbe713a0fad04493535a73dd80e057)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
@@ -199,39 +204,20 @@ Puis nous avons refait proprement le système d'exception avec un fichier ERREUR
 
 ### 7. Séance 2 — Avancé ATTENTION
 
-
-*Utilisation d’au moins trois fonctionnalités parmi :*  
-
-
-- *expressions régulières*  ATTENTION
-
-     Voir ligne
-
 - *filtres et maps*  
 
-     Voir ligne 170
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3)
-
-Sorted => trie
+[ligne 170](https://github.com/Cyrilsch3/parking-magique/commit/82dcce8995947dee23712fcd5b15b3dcd2aeffe3)
 
 - *fonctions lambda*
 
-     Voir ligne 228 
-
-[commit](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
+[ligne 228 ](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
 
 - *générateurs (hors property)*  ATTENTION
-
-     Voir ligne 
 
 - *décorateurs*
 
 ```python
-@classmethod
-    def liste_place(cls):
-        #Retourne la liste complète des places du parking sous forme lisible.
-        return [str(place) for place in cls.places()]
+
 ```
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/8162c7b2158ce27f4bdb9a330d0c13d324aab451)
