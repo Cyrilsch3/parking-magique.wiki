@@ -33,11 +33,22 @@ J'ai également participé activement à la préparation / formulation des quest
 ### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
-- instancier : [ligne 22](https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e)
+- instancier et utiliser : [ligne 304](https://github.com/Cyrilsch3/parking-magique/commit/1e1cdbccdcbe025ce9fbc3805b99a2cf8be92099#diff-1857ddb43608d9025ba0fe7743856f8ea3fbe713a0fad04493535a73dd80e057)
 
 ```python
-for p in data.get("places", []):
-        place = Place(p["etage"], p["zone"], p["numero"], p["type_place"], p.get("plaque"))
+                print("--- Liste de tous les abonnements ---")
+                print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format("ID", "Nom", "Prénom", "Plaque", "Place", "Fin"))
+                print("-" * 80)
+                for abo in Parking.abonnements():
+                    print("{:<7} {:<15} {:<15} {:<15} {:<12} {:<12}".format(
+                        abo.id,
+                        abo.nom,
+                        abo.prenom,
+                        abo.plaque,
+                        abo.place if abo.place else "-",
+                        abo.date_fin().strftime("%Y-%m-%d")
+                    ))
+                print("-" * 80)
 ```
 
 ### 4. Séance 2 — @property
