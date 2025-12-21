@@ -173,23 +173,29 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 
 *Utilisation de fonction lambda pour le tri des places par étages et par id
 
-<img width="314" height="25" alt="image" src="https://github.com/user-attachments/assets/a808b760-1ecc-4bc5-964f-f96885b4654f" />
-
+```python
+places = sorted(places, key=lambda p: p.id)
+```
 
 [ligne 193](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
 )
 
 Générateur qui parcours la liste des abonnés et trouve le premier abonnement correspondant à la plaque données (grâce à next):
 
-<img width="474" height="20" alt="image" src="https://github.com/user-attachments/assets/b3571ec3-4e3e-45e4-98c0-a8b888a2f0b0" />
-
+```python
+abo = next((a for a in Parking.abonnements if a[2] == plaque), None)
+```
 
 [ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
 )
 
-Utilisation de méthode (classmethod) : 
-
-<img width="351" height="75" alt="image" src="https://github.com/user-attachments/assets/9129ae9c-1c2e-400d-8e9d-c433a541b0c3" />
+Utilisation de méthode (classmethod) :
+ 
+```python
+@classmethod
+def lister_plaques_abo(cls):
+    return [ab.plaque for ab in cls.abonnements]
+```
 
 [ligne 53, 57 et 63](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
 
