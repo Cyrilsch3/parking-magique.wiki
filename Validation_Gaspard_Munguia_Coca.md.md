@@ -256,6 +256,24 @@ j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transform
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
+--> ici dans le prochain commit j'ai mit du temps mais j'ai reussi a implémenté des décorateurs avec wrap pour sécuriser la DB : 
+```python 
+# ---------------- Décorateur pour sécuriser l'accès aux tables ----------------
+def securiser_table(fonction):
+    @wraps(fonction)
+    def wrapper(table, *args, **kwargs):
+        # Vérification du nom de table (lettres, chiffres, underscore)
+        if not re.match(r"^[A-Za-z0-9_]+$", table):
+            raise ErreurDansLaDB(f"Nom de table invalide : {table}")
+        try:
+            return fonction(table, *args, **kwargs)
+        except sqlite3.Error as e:
+            raise ErreurDansLaDB(f"Erreur SQLite lors de l'opération sur la table '{table}': {e}") from e
+        except Exception as e:
+            raise ErreurDansLaDB(f"Erreur inattendue lors de l'opération sur la table '{table}': {e}") from e
+    return wrapper
+```
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/7e46976a316542ed52d19bb128d907f5845c6002)
 *→ Ajouter trois liens GitHub correspondant.*
 
 ---
