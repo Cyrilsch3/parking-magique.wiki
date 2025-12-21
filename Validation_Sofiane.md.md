@@ -210,9 +210,13 @@ Puis nous avons refait proprement le système d'exception avec un fichier ERREUR
 
 - *fonctions lambda*
 
-[ligne 228 ](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
+[ligne 228](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
 
-- *générateurs (hors property)*  ATTENTION
+- *générateurs (hors property)*
+
+(Correction) Le générateur fait défiler toutes les places du parking une par une pour trouver la première dont l’id correspond à place_id
+
+[ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/14852ae3f632f4ae33a6dfaf2296586988062f6b)
 
 - *décorateurs*
 
