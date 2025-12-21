@@ -340,7 +340,7 @@ j'utilise la fonction map afin de parcourir le Tuple et de  ensuite le transform
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
---> ici dans le prochain commit j'ai mit du temps mais j'ai reussi a implémenté des décorateurs avec wrap pour sécuriser la DB : 
+--> ici dans le prochain commit j'ai mit du temps mais j'ai réussi a implémenté des décorateurs avec wrap pour sécuriser la DB (l'IA ma aider a mettre en place cette fonction car elle aborde des notions complexe et j'avais besoin d'aide: 
 ```python 
 # ---------------- Décorateur pour sécuriser l'accès aux tables ----------------
 def securiser_table(fonction):
