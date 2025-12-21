@@ -45,6 +45,12 @@ Les instances de la class on été définie comme sur l'image ci-dessous :
 
 <img width="240" height="136" alt="image" src="https://github.com/user-attachments/assets/3a61ffe8-774f-4793-af53-cdb86c603da0" />
 
+Plus tard, j'ai instancier la classe abonnement via ma fonction créer abonnement.
+
+<img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/a12f0373-be39-4013-b9d6-db80a7ec1160" />
+
+[Ligne 208-215](https://github.com/Cyrilsch3/parking-magique/commit/2f75139b4a9ead9a36bb7aed957cc4b7ab9011e9)
+
 Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
 
 <img width="341" height="77" alt="image" src="https://github.com/user-attachments/assets/a93fe3fd-6127-4762-8827-f106b2a821a7" />
