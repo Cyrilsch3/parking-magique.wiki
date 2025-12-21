@@ -193,29 +193,6 @@ Utilisation de la branche main. Nous nous sommes organisé autour de celle-ci po
 
 ## Bonus
 
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
-- *Description sous forme de User Story*
-
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
-
----
-
 -*Première version de la console (non implémentée au début par les classes). Juste la logique de [celle-ci](https://github.com/Cyrilsch3/parking-magique/commit/2d04c42f65fa1e081d93214af7330be2da42f0ca).*
 
 -*Gestion de tout le processus pour la gestion d'un abonnement (modification/prolongation/[création](https://github.com/Cyrilsch3/parking-magique/commit/84048ae574cfa0b5bccceb67dcb690c9118bd1b1))*
