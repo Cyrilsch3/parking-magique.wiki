@@ -208,9 +208,16 @@ Sorted => trie
 
      Voir ligne 
 
-- *décorateurs*  ATTENTION
+- *décorateurs*
 
-     Voir ligne 
+```python
+@classmethod
+    def liste_place(cls):
+        #Retourne la liste complète des places du parking sous forme lisible.
+        return [str(place) for place in cls.places()]
+```
+
+[commit](https://github.com/Cyrilsch3/parking-magique/commit/8162c7b2158ce27f4bdb9a330d0c13d324aab451)
 
 ---
 
