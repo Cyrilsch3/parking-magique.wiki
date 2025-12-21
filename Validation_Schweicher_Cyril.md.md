@@ -71,15 +71,40 @@ nouvel_abo = Abonnement(
 
 Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
 
-<img width="341" height="77" alt="image" src="https://github.com/user-attachments/assets/a93fe3fd-6127-4762-8827-f106b2a821a7" />
+```python
+@classmethod
+def lister_plaques_abo(cls):
+    return [ab.plaque for ab in cls.abonnements]
+```
 
 Retrouver_id qui retrouve l'id d'un abonné sur base de sa plaque (ligne 58)
 
-<img width="496" height="119" alt="image" src="https://github.com/user-attachments/assets/2268c46e-a480-4b69-aeb7-41d2a0d33050" />
+```python
+@classmethod
+def retrouver_id(cls, plaque):  
+    plaque = plaque.strip().upper()
+    abo = next((a for a in cls.abonnements if a.plaque == plaque), None)
+    return abo.id if abo else None
+```
 
 Ou encore allonger_abonnement qui cherche un abonné sur base de son id pour lui ajouter le nombre de mois souhaité à la durée de son abonnement, en renvoyant un message de validation ou un message d'erreur si il y'en a une. (ligne 63)
 
-<img width="696" height="340" alt="image" src="https://github.com/user-attachments/assets/63b50521-024c-4a93-b773-cfca1a805775" />
+```python
+@classmethod
+def allonger_abonnement(cls, id, nb_mois):
+    # Chercher l'abonnement correspondant à l'ID
+    abo = next((a for a in cls.abonnements if a.id == id), None)
+    if abo is None:
+        return [False, f"Aucun abonnement trouvé avec l'ID {id}"]
+
+    # Vérifier que nb_mois est un entier positif
+    if not isinstance(nb_mois, int) or nb_mois <= 0:
+        return [False, "La durée à ajouter doit être un entier positif"]
+
+    # Allonger la durée
+    abo.duree += nb_mois
+    return [True, f"Abonnement {id} prolongé de {nb_mois} mois. Nouvelle durée : {abo.duree} mois."]
+```
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
 
