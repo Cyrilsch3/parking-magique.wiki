@@ -235,7 +235,14 @@ print("\nAnnulation de la saisie.")
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
+- *expressions régulières* : 
+```python
+    if not re.match(r"^[A-Za-z0-9_]+$", table):
+        raise ErreurDansLaDB(f"Nom de table invalide : {table}")
+```
+dans le commit suivant --> : [commit](https://github.com/Cyrilsch3/parking-magique/commit/c7ea1171247846f8d7b383187ae029c86cb67a14)
+
+
 - *filtres et maps* :  
 --> dans le code ajouter suivant : 
 ```python
