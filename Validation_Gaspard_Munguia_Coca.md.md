@@ -61,7 +61,8 @@ ici j'optimise du code de base :
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-* [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py) 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/cca2e82003036419d99354b5ef16773882ab0f00) 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/ab93085f144c1b7ace4ed3faf101a444fa4bc717)
 
 ```python
 class Abonne:
@@ -105,11 +106,103 @@ class Abonne:
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-* [Commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/ab93085f144c1b7ace4ed3faf101a444fa4bc717)
+ 
+a la ligne suivante : 
+
+```python
+
+            self.__abbonnes.append(Abonne("Dupuis", "Marie", "AA-452-KM", 12, datetime(2025, 1, 1).date(), "2A05"))
+            self.__abbonnes.append(Abonne("Bernard", "Luc", "DB-793-QF", 6, datetime(2025, 3, 15).date(), "1B02"))
+            self.__abbonnes.append(Abonne("Leclerc", "Antoine", "FG-219-LR", 12, datetime(2025, 2, 1).date(), "0A02"))
+            self.__abbonnes.append(Abonne("Martin", "Céline", "JH-887-PN", 3, datetime(2025, 4, 1).date(), None))
+            self.__abbonnes.append(Abonne("Roche", "Damien", "KL-045-TZ", 12, datetime(2025, 1, 10).date(), None))
+            self.__abbonnes.append(Abonne("Morel", "Sophie", "BC-338-JC", 6, datetime(2025, 2, 20).date(), None))
+            self.__abbonnes.append(Abonne("Gonzalez", "Thierry", "EV-612-NV", 3, datetime(2025, 4, 5).date(), None))
+            self.__abbonnes.append(Abonne("Petit", "Hélène", "QW-901-HS", 12, datetime(2025, 3, 1).date(), None))
+```
+
+et 
+
+```python 
+            self.__places.append(Place(-1, 'A', '01', 'Compacte'))
+            self.__places.append(Place(-1, 'A', '02', 'Compacte'))
+            self.__places.append(Place(-1, 'A', '03', 'Compacte'))
+            self.__places.append(Place(-1, 'A', '04', 'Compacte'))
+            self.__places.append(Place(-1, 'B', '01', 'Compacte'))
+            self.__places.append(Place(-1, 'B', '02', 'Compacte'))
+            self.__places.append(Place(-1, 'B', '03', 'Compacte'))
+            self.__places.append(Place(-1, 'B', '04', 'Compacte'))
+            self.__places.append(Place(-1, 'C', '01', 'Large'))
+            self.__places.append(Place(-1, 'C', '02', 'Large'))
+            self.__places.append(Place(-1, 'C', '03', 'Large'))
+            self.__places.append(Place(-1, 'C', '04', 'Large'))
+            self.__places.append(Place(0, 'A', '01', 'Large'))
+            self.__places.append(Place(0, 'A', '02', 'Large'))
+            self.__places.append(Place(0, 'A', '03', 'Large'))
+            self.__places.append(Place(0, 'A', '04', 'Large'))
+            self.__places.append(Place(0, 'A', '05', 'PMR'))
+            self.__places.append(Place(0, 'A', '06', 'PMR'))
+            self.__places.append(Place(0, 'B', '01', 'Électrique'))
+            self.__places.append(Place(0, 'B', '02', 'Électrique'))
+            self.__places.append(Place(0, 'B', '03', 'Compacte'))
+            self.__places.append(Place(0, 'B', '04', 'Compacte'))
+            self.__places.append(Place(0, 'C', '01', 'Large'))
+            self.__places.append(Place(0, 'C', '02', 'Large'))
+            self.__places.append(Place(0, 'C', '03', 'Large'))
+            self.__places.append(Place(0, 'C', '04', 'Large'))
+            self.__places.append(Place(1, 'A', '01', 'Compacte'))
+            self.__places.append(Place(1, 'A', '02', 'Compacte'))
+            self.__places.append(Place(1, 'A', '03', 'Compacte'))
+            self.__places.append(Place(1, 'A', '04', 'Compacte'))
+            self.__places.append(Place(1, 'A', '05', 'PMR'))
+            self.__places.append(Place(1, 'B', '01', 'Compacte'))
+            self.__places.append(Place(1, 'B', '02', 'Compacte'))
+            self.__places.append(Place(1, 'B', '03', 'Compacte'))
+            self.__places.append(Place(1, 'B', '04', 'Compacte'))
+            self.__places.append(Place(1, 'B', '12', 'Large'))
+            self.__places.append(Place(1, 'C', '01', 'Large'))
+            self.__places.append(Place(1, 'C', '02', 'Large'))
+            self.__places.append(Place(2, 'A', '01', 'Compacte'))
+            self.__places.append(Place(2, 'A', '02', 'Compacte'))
+            self.__places.append(Place(2, 'A', '03', 'Compacte'))
+            self.__places.append(Place(2, 'A', '04', 'Compacte'))
+            self.__places.append(Place(2, 'A', '05', 'Compacte'))
+            self.__places.append(Place(2, 'B', '01', 'Compacte'))
+            self.__places.append(Place(2, 'B', '02', 'Compacte'))
+            self.__places.append(Place(2, 'B', '03', 'Compacte'))
+            self.__places.append(Place(2, 'B', '04', 'Compacte'))
+            self.__places.append(Place(2, 'C', '01', 'Électrique'))
+            self.__places.append(Place(2, 'C', '02', 'Électrique'))
+            self.__places.append(Place(2, 'C', '03', 'Large'))
+            self.__places.append(Place(2, 'C', '04', 'Large'))
+            self.__places.append(Place(3, 'A', '01', 'Compacte'))
+            self.__places.append(Place(3, 'A', '02', 'Compacte'))
+            self.__places.append(Place(3, 'A', '03', 'Compacte'))
+            self.__places.append(Place(3, 'A', '04', 'Compacte'))
+            self.__places.append(Place(3, 'B', '01', 'Compacte'))
+            self.__places.append(Place(3, 'B', '02', 'Compacte'))
+            self.__places.append(Place(3, 'B', '03', 'Large'))
+            self.__places.append(Place(3, 'B', '04', 'Large'))
+            self.__places.append(Place(3, 'C', '01', 'Large'))
+            self.__places.append(Place(3, 'C', '02', 'Large'))
+            self.__places.append(Place(3, 'C', '03', 'Large'))
+            self.__places.append(Place(3, 'C', '04', 'Large'))
+```
+
+dans la les liste : 
+
+```python
+        self.__places = []
+        self.__abbonnes = []
+```
 
 Pour stocker pour l'instant mes données comme les places de parking ou des clients, ou des tarifs, j'utilise des liste de données, elle seront remplacer plus tard par une base de donnée en liteSQL.
 
-j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard mais pour l'instant non pertinent : * [commit](https://github.com/Cyrilsch3/parking-magique/commit/ea3494bc7f19d3ad19f89cd9f6444a26fe20fdd6)
+j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard mais pour l'instant non pertinent : *  [commit](https://github.com/Cyrilsch3/parking-magique/commit/ea3494bc7f19d3ad19f89cd9f6444a26fe20fdd6)
+
+<img width="777" height="704" alt="image" src="https://github.com/user-attachments/assets/ce77670d-6014-4676-9cc1-edd09f79b8c4" />
+
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
