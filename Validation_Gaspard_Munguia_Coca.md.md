@@ -113,7 +113,23 @@ j'ai aussi fait ceci dans une des commades, cela peut s'avérer utile plus tard 
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-* [commit](https://github.com/Cyrilsch3/parking-magique/blob/ec8222abdf8d5924c0a076c7958d78ab899c0bda/MVP.py)
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/383cb36bda1adce870919574cee9925d31e19218)
+
+voilà une Exception personnaliser que je raise tout seul sur base d'un fichier qui sert a les capter : 
+
+```python
+    except sqlite3.Error as e:
+        # Capture toutes les erreurs spécifiques à SQLite
+        raise ErreurDansLaDB(f"Une erreur SQLite est survenue lors de la connexion ou de l'exécution : {e}") from e
+```
+
+Voilà une autre exception implémenté lors du commit [commit](https://github.com/Cyrilsch3/parking-magique/commit/c97e6baf286da5ad98dbc83db3e7cc94977ce83e):
+
+```python
+if not self.dateArrivee:
+            raise erreurMvp("Impossible de calculer le tarif : la date d'arrivée est inexistante !")
+```
+
 
 les exceptions ce trouve ici principalement dans le terminal et dans la console, pour éviter les erreurs de type EOFError (si aucune entrée est donnée pour éviter un gros message d'erreur en console et une fin propre du programme. 
 
