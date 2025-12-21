@@ -441,9 +441,9 @@ class TestPlace(unittest.TestCase):
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  les commits ont été fait via githubDesktop, et ont presque toujours un nom et une description ex : 
 * [commit](https://github.com/Cyrilsch3/parking-magique/commit/040bf8e77e5ba50abc96704374e45751fbf1d03b)
-- *nombre de commits*  j'ai durant le project pu faire un totale de 50 commits 
+- *nombre de commits*  j'ai durant le project pu faire un totale de 60 commits 
 - *utilisation de branches*  j'ai coder principalment dans le main dans la branche de la DB et dans le branche du Gaspard-MVP
-- *autres éléments pertinents* j'ai pu ajouter un totale de 7000lignes de codes et remplacer 6000 lignes j'ai fait de l'optimisation de de l'ajout (ces valeurs sont des valeurs avant que la base de donnée soit fini je penses que elle vont exploser avec le temps)  
+- *autres éléments pertinents* j'ai pu ajouter un totale de 7000 lignes de codes et remplacer 5000 lignes j'ai fait de l'optimisation de de l'ajout (ces valeurs sont des valeurs avant que la base de donnée soit fini je penses que elle vont exploser avec le temps)  
 
 ---
 
