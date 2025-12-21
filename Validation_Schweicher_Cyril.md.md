@@ -43,20 +43,27 @@ Nous sommes arrivés au résultat suivant :
 
 Les instances de la class on été définie comme sur l'image ci-dessous : 
 
-<img width="221" height="173" alt="image" src="https://github.com/user-attachments/assets/99c1738d-6d82-46ac-a96f-5feb6a798b4f" />
+```python
+class Tarif:
+    _gratuit_minutes = 15
+    _prix_premiere_heure = 2
+    _prix_deuxieme_heure = 2
+    _prix_heures_suivantes = 1.5
+    _prix_max_10h = 15
+    _prix_abonnement_simple = 70
+    _prix_abonnement_reserver = 90
+``` 
 
 Plus tard, j'ai instancier la classe abonnement via ma fonction créer abonnement.
 
-<img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/a12f0373-be39-4013-b9d6-db80a7ec1160" />
-
 ```python
- nouvel_abo = Abonnement(
-                    nom=nom_client,
-                    prenom=prenom_client,
-                    plaque=plaque_client,
-                    duree=duree_abonnement,
-                    date_debut=date_debut_abonnement,
-                    place_attribuee=place_reserve
+nouvel_abo = Abonnement(
+    nom=nom_client,
+    prenom=prenom_client,
+    plaque=plaque_client,
+    duree=duree_abonnement,
+    date_debut=date_debut_abonnement,
+    place_attribuee=place_reserve
                 )
 ```
 
