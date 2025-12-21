@@ -257,6 +257,8 @@ Ce test vérifie qu’une durée d’abonnement négative est interdite : [commi
 
 - échanges réguliers avec le client afin de clarifier les besoins
 
+- Création du diagramme UML => classe Parking
+
 - sécurisation des classes principales: abonnement, place et parking
 
 - ajout et implémentation de l’arrivée d’un véhicule via l’interface en ligne de commande
