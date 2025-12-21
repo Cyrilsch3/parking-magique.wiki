@@ -110,18 +110,29 @@ def allonger_abonnement(cls, id, nb_mois):
 
 J'ai ensuite utiliser ces méthodes et ces instances dans le fichier console et dans le GUI. Dans l'exemple ci-dessous, j'appel la méthode prolonger_abonnement dans la console dans le menu abonnement :
 
-<img width="610" height="118" alt="image" src="https://github.com/user-attachments/assets/4e7da668-fa2d-4b3b-aee1-25eac566ccce" />
+```python
+if choix_abo_existant == 0:
+    id_abo = input("Quel est l'id de votre abonnement ? : ")
+    nbr_mois_en_plus = input("De combien de mois voulez vous allonger votre abonnement ?")
+    Parking.allonger_abonnement(id=id_abo, nb_mois=nbr_mois_en_plus)
+    print("Abonnement prolongé avec succès")
+    menu_demarrage()
+```
 
 [ligne 203 - 208](https://github.com/Cyrilsch3/parking-magique/commit/8bcd47c9b3cb5310b62da1d009b937ec61e98ec4)
 
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*Toujours pour la class tarif, j'ai utilisé plusieurs setter. Cela à permit d'éviter des encodages incorrecte comme des tarifs négatifs par exemple : 
+*Toujours pour la class tarif, j'ai utilisé plusieurs setter. Cela à permit d'éviter des encodages incorrecte comme des tarifs négatifs par exemple :
+ 
+```python
+@gratuit_minutes.setter
+def gratuit_minutes(cls, value):
+    cls._gratuit_minutes = cls._verif(value)
+```
 
-<img width="287" height="72" alt="image" src="https://github.com/user-attachments/assets/333ea690-8c48-41f0-9ab5-b3d916da4b9e" />
-
-La valeur entrée passait dans la méthode _vérif qui s'assurait que la valeur entrée était bien un nombre positif. 
+La valeur entrée passait dans la méthode _vérif qui s'assurait que la valeur entrée était bien un nombre entier positif. 
 
 Je n'ai pas utilisé de getter car ils me paraissait inutile pour cette class vu que aucune méthode ne modifiait directement la valeur et si cela était, fait, c'était vérifier par les setters.
 
