@@ -10,9 +10,9 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*En parallèle du cahier des charges de Gaspard, j'ai moi aussi crée un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en me basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*
+*En parallèle du cahier des charges de Gaspard, j'ai moi aussi créé un cahier des charges. Cependant, celui-ci me paraissait incomplet et donc, en me basant sur le modèle complet d'un cahier des charges qui se trouve dans le cours, mon ancien cahier des charges et celui de Gaspard, j'en ai rédigé un plus complet.*
   
-*Le reste du groupe à été chargé de relire et de corriger derrière moi pour être sur que notre cahier des charges était bien complet.*  
+*Le reste du groupe a été chargé de relire et de corriger derrière moi pour être sur que notre cahier des charges était bien complet.*  
 
 [lien cahier des charges](https://github.com/Cyrilsch3/parking-magique/blob/main/Brick_brack/Cahier%20des%20charge1.docx.pdf)
 
@@ -41,7 +41,7 @@ Nous sommes arrivés au résultat suivant :
 
 [Commit de la class tarif](https://github.com/Cyrilsch3/parking-magique/commit/331c5b9e32b7b0a1b920c9acf13b20cbbb5a5cd6)
 
-Les instances de la class on été définie comme sur l'image ci-dessous : 
+La class on été définie comme sur l'image ci-dessous : 
 
 ```python
 class Tarif:
@@ -54,7 +54,7 @@ class Tarif:
     _prix_abonnement_reserver = 90
 ``` 
 
-Plus tard, j'ai instancier la classe abonnement via ma fonction créer abonnement.
+Plus tard, j'ai instancié la class abonnement via ma fonction créer abonnement.
 
 ```python
 nouvel_abo = Abonnement(
@@ -68,6 +68,8 @@ nouvel_abo = Abonnement(
 ```
 
 [Ligne 208-215](https://github.com/Cyrilsch3/parking-magique/commit/2f75139b4a9ead9a36bb7aed957cc4b7ab9011e9)
+
+Utilisation des class :
 
 Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
 
@@ -108,7 +110,9 @@ def allonger_abonnement(cls, id, nb_mois):
 
 [commit](https://github.com/Cyrilsch3/parking-magique/commit/e8d788ada8ac48cc5c85e32f0671dbcb1f569c76)
 
-J'ai ensuite utiliser ces méthodes et ces instances dans le fichier console et dans le GUI. Dans l'exemple ci-dessous, j'appel la méthode prolonger_abonnement dans la console dans le menu abonnement :
+J'ai ensuite utiliser ces méthodes et ces instances dans le fichier console et dans le GUI. Dans l'exemple ci-dessous, j'appel la méthode prolonger_abonnement dans la console dans le menu abonnement.
+
+Exemple :
 
 ```python
 if choix_abo_existant == 0:
@@ -156,8 +160,9 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 
 
 ### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans la console.
+*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.* 
+ 
+J'ai définis une exception DateAbonnementInvalide que j'active lorsqu'un abonnement est crée avec une date de début qui est dans le passé. Je l'ai crée dans une classe puis l'ai intégré dans la console.
 
 [Création de l'exception](https://github.com/Cyrilsch3/parking-magique/commit/d73c6b9f1782c1963ac77556a87d8870b145176c)
 
@@ -171,6 +176,8 @@ Puis amélioration de l'affichage pour le rendre plus clair et espacé : [lignes
 - *générateurs (hors property)*  
 - *décorateurs*  
 
+Fonction lambda : 
+
 Utilisation de fonction lambda pour le tri des places par étages et par id
 
 ```python
@@ -179,6 +186,8 @@ places = sorted(places, key=lambda p: p.id)
 
 [ligne 193](https://github.com/Cyrilsch3/parking-magique/commit/b34c425610f860530e7fbc8a189aa25933a19674
 )
+
+Générateur : 
 
 Générateur qui parcours la liste des abonnés et trouve le premier abonnement correspondant à la plaque données (grâce à next):
 
