@@ -49,6 +49,17 @@ Plus tard, j'ai instancier la classe abonnement via ma fonction créer abonnemen
 
 <img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/a12f0373-be39-4013-b9d6-db80a7ec1160" />
 
+```python
+ nouvel_abo = Abonnement(
+                    nom=nom_client,
+                    prenom=prenom_client,
+                    plaque=plaque_client,
+                    duree=duree_abonnement,
+                    date_debut=date_debut_abonnement,
+                    place_attribuee=place_reserve
+                )
+```
+
 [Ligne 208-215](https://github.com/Cyrilsch3/parking-magique/commit/2f75139b4a9ead9a36bb7aed957cc4b7ab9011e9)
 
 Dans la class parking, j'ai aussi créer certaine méthode comme lister_place_abo qui renvoie une liste de toutes les plaques des abonnées (ligne 53)
