@@ -189,6 +189,25 @@ abo = next((a for a in Parking.abonnements if a[2] == plaque), None)
 [ligne 156](https://github.com/Cyrilsch3/parking-magique/commit/9a79344f44f51a924fd42ed5b2841722e245740f
 )
 
+Filter : 
+
+Utilisation d'un filtre qui ne garde que les places réservées par des abonnement dont la date de validité n'est pas dépassée
+
+```python
+@classmethod
+def places_abonnes(cls):
+    #Retourne la liste des places réservées avec plaque, uniquement pour les abonnements encore valides
+    today = date.today()
+    abonnements_valides = filter(lambda ab: ab.place is not None and ab.date_fin() > today, cls.abonnements())
+    result = list(
+        map(
+            lambda ab: (next((p for p in cls.places() if p.id.upper() == ab.place.upper()), None), ab.plaque),
+            abonnements_valides
+        )
+    )
+    return [t for t in result if t[0] is not None]
+```
+
 Utilisation de méthode (classmethod) :
  
 ```python
