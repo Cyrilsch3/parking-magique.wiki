@@ -380,6 +380,7 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
         if self.plaque_reservee and voiture != self.plaque_reservee:
             print(f"l'étage {self.etage}, Place {self.zone + self.numero} est reservée pour {self.plaque_reservee} !")
             print(f"Veuillez introduire une autre place pour vous garer !!")
+            return False
         if not self.est_occupe:
             self.voiture = voiture
             self.est_occupe = True
@@ -393,7 +394,38 @@ ici les deux spécification pertinent ce trouvent dans : la fonction réserver q
 
 Ici le commit de test unitaires lié au MVP 
 
-* [commit](https://github.com/Cyrilsch3/parking-magique/blob/de56c2696ad420a3dc39233be27cd34636aa876d/tests/test_place.py)
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/b2ab0361f71b472c04233a30fa347552071cee70)
+
+et j'exécute ce code : 
+
+```python
+class TestPlace(unittest.TestCase):
+
+    @patch("builtins.input", return_value="ABC-123")
+    def test_occuper_place_libre_simule_input(self, mock_input):
+        """
+        Pré :
+            - La place est libre (est_occupe = False)
+        Post :
+            - La place est occupée par la plaque entrée via l'input
+            - est_occupe passe à True
+        """
+        # Arrange : créer une place libre
+        p = Place(-1, 'A', '01', 'Compacte')
+
+        # Pré : la place doit être libre
+        self.assertFalse(p.est_occupe)
+        self.assertIsNone(p.voiture)
+
+        # Act : simuler l’input de la plaque pour occuper la place
+        plaque = input("Entrer la plaque de la voiture : ").strip().upper()
+        res = p.occuper(plaque)
+
+        # Post : vérifications
+        self.assertTrue(res)                     # La méthode retourne True
+        self.assertTrue(p.est_occupe)            # La place est maintenant occupée
+        self.assertEqual(p.voiture, "ABC-123")  # La voiture est bien celle entrée
+```
 
 
 ---
