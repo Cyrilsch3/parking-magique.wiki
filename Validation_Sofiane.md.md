@@ -286,6 +286,10 @@ Ce test vérifie qu’une durée d’abonnement négative est interdite : [commi
 
 - réorganisation et ajout pour les tests unitaires en accord avec l’architecture du code
 
+- travail de manière global sur le fichier les_classes / gui / interface_commande pour améliorer / optimiser le code
+
+- report de bug / ajout à faire / corriger dans le gui
+
 - relecture finale pour détecter des erreurs potentiel + correction / optimisation dans le code
 
 **Dans l’organisation :**
