@@ -458,12 +458,17 @@ class TestPlace(unittest.TestCase):
 ## Bonus
 
 *Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  --> * [commit](https://github.com/Cyrilsch3/parking-magique/commit/7e46976a316542ed52d19bb128d907f5845c6002)
+- *Quantité de travail exceptionnelle* : 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/7e46976a316542ed52d19bb128d907f5845c6002)
 - *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  --> * [commit](https://github.com/Cyrilsch3/parking-magique/commit/7e46976a316542ed52d19bb128d907f5845c6002)
-- *Réalisation particulièrement intéressante* → * [commit](https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706)
-- *Explications claires et structurées*  --> 
-- *Description sous forme de User Story* --> * [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
+- *Concepts avancés bien utilisés* : 
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/7e46976a316542ed52d19bb128d907f5845c6002)
+- *Réalisation particulièrement intéressante* :
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/6a3565658bc9ea25fcef6f889836c021d6a8f706)
+- *Explications claires et structurées* :
+* [commit](https://github.com/Cyrilsch3/parking-magique/commit/cca2e82003036419d99354b5ef16773882ab0f00)
+- *Description sous forme de User Story* :
+* [User story / epic](https://github.com/Cyrilsch3/parking-magique/wiki/User_Epic.md)
 
 ### *Exemples supplémentaires possibles :*
 - *Application communiquant via des sockets*  
