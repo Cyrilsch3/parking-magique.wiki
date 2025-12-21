@@ -33,6 +33,12 @@ J'ai également participé activement à la préparation / formulation des quest
 ### 3. Séance 1 — Base OO EXPLICATION 
 *Principes orienté-objet : définir, instancier et utiliser.*  
 
+- instancier : [ligne 22](https://github.com/Cyrilsch3/parking-magique/commit/3859c55f8f6b3e8e86680438c0fdabbe4deac14e)
+
+```python
+for p in data.get("places", []):
+        place = Place(p["etage"], p["zone"], p["numero"], p["type_place"], p.get("plaque"))
+```
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
